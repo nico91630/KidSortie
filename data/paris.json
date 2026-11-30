@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:17:57.293Z",
+  "updatedAt": "2026-11-30T01:46:04.108Z",
   "source": "Ville de Paris, ODbL",
   "events": [
     {
@@ -13743,24 +13743,6 @@
       "aiSummary": "La médiathèque de Paris accueille le spectacle jeunesse et multilingue \"Héroïnes sans frontières\". Les enfants découvrir cette représentation artistique avant de participer à un temps d'échange constructif autour de l'égalité entre les femmes et les hommes. Cette sortie culturelle et engagée permet d'aborder des thématiques sociétales importantes à travers une approche adaptée au jeune public."
     },
     {
-      "title": "Les P'tits Trucs",
-      "start": "2027-01-13T16:00:00+02:00",
-      "end": "2027-01-13T17:30:00+02:00",
-      "city": "Paris",
-      "lat": 48.899422,
-      "lon": 2.33642,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.paris.fr/lieux/bibliotheque-jacqueline-de-romilly-1745",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Tous les mercredis après-midi, à Romilly, on joue, on crée, on bidouille, bref : on s'amuse ! À 16h dans la salle d'animation, à partir de 6 ans",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/02/huge-0deef0d50f277f4996684c645ca5b447.png",
-      "aiSummary": "Chaque mercredi après-midi à Romilly, les enfants dès 6 ans se retrouvent pour jouer, créer et bidouiller ensemble dans la salle d'animation. Ce rendez-vous ludique et manuel à 16h offre un moment idéal pour s'amuser, imaginer et développer sa créativité à travers des activités variées."
-    },
-    {
       "title": "Mercredi Jeux Vidéo",
       "start": "2027-01-13T16:00:00+02:00",
       "end": "2027-01-13T17:30:00+02:00",
@@ -13777,6 +13759,24 @@
       "description": "La médiathèque sort ses jeux vidéo ! Venez vous défiez entre amis ou en famille sur PS5 ou Switch 2, avec les manettes ou en réalité virtuelle.",
       "image": "https://cdn.paris.fr/qfapv4/2022/08/18/huge-4b13ac0d9d4dcbc04079d093b0110868.jpg",
       "aiSummary": "Lors de ce mercredi jeux vidéo à Paris, les enfants pourront s'amuser en famille ou entre amis sur PS5 ou Nintendo Switch, en testant des parties avec manettes ou en réalité virtuelle. Cette sortie ludique et conviviale à la médiathèque est idéale pour partager un moment de divertissement numérique et découvrir de nouvelles expériences interactives tous ensemble."
+    },
+    {
+      "title": "Les P'tits Trucs",
+      "start": "2027-01-13T16:00:00+02:00",
+      "end": "2027-01-13T17:30:00+02:00",
+      "city": "Paris",
+      "lat": 48.899422,
+      "lon": 2.33642,
+      "category": "Spectacle",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": 0,
+      "url": "https://www.paris.fr/lieux/bibliotheque-jacqueline-de-romilly-1745",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Tous les mercredis après-midi, à Romilly, on joue, on crée, on bidouille, bref : on s'amuse ! À 16h dans la salle d'animation, à partir de 6 ans",
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/02/huge-0deef0d50f277f4996684c645ca5b447.png",
+      "aiSummary": "Chaque mercredi après-midi à Romilly, les enfants dès 6 ans se retrouvent pour jouer, créer et bidouiller ensemble dans la salle d'animation. Ce rendez-vous ludique et manuel à 16h offre un moment idéal pour s'amuser, imaginer et développer sa créativité à travers des activités variées."
     },
     {
       "title": "Transparence : la première exposition du Palais des enfants",
