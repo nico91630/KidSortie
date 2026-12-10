@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-12-09T11:40:13.219Z",
+  "updatedAt": "2026-12-10T03:18:37.126Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Atelier d’éveil sonore et corporel",
-      "start": "2026-12-09T11:00:00.000Z",
-      "end": "2026-12-09T11:00:00.000Z",
-      "city": "Étampes",
-      "lat": 48.443969,
-      "lon": 2.166621,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": 0,
-      "description": " ",
-      "image": null,
-      "source": "Essonne Tourisme (Apidae)",
-      "url": "https://www.essonnetourisme.com/p/atelier-deveil-sonore-et-corporel/"
-    },
     {
       "title": "Fête des Enfants",
       "start": "2026-12-18T11:00:00.000Z",
