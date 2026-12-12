@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:45:44.567Z",
+  "updatedAt": "2026-12-12T12:46:27.405Z",
   "source": "Agendas locaux et événements vérifiés",
   "events": [
     {
@@ -42,25 +42,6 @@
       "image": null
     },
     {
-      "title": "3 p'tites notes",
-      "city": "Brétigny-sur-Orge",
-      "start": "2026-12-12T11:00:00+01:00",
-      "end": "2026-12-12T11:30:00+01:00",
-      "description": "Éveil musical pour les 0 à 5 ans à la médiathèque Marguerite Duras, sur réservation.",
-      "url": "https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/3-ptites-notes-12",
-      "source": "Médiathèques Cœur d'Essonne",
-      "minAge": null,
-      "maxAge": null,
-      "lat": 48.611,
-      "lon": 2.305,
-      "locationApprox": true,
-      "category": "Événement",
-      "familyVerified": true,
-      "christmas": false,
-      "price": null,
-      "image": null
-    },
-    {
       "title": "Modu'Laz Noël",
       "city": "Longpont-sur-Orge",
       "start": "2026-12-12T14:00:00+01:00",
@@ -68,7 +49,7 @@
       "description": "Atelier pour fabriquer une décoration de Noël à la découpeuse laser, dès 8 ans. Entrée libre.",
       "url": "https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/atelier/modulaz-noel",
       "source": "Médiathèques Cœur d'Essonne",
-      "minAge": null,
+      "minAge": 8,
       "lat": 48.6425,
       "lon": 2.2929,
       "locationApprox": true,
@@ -87,8 +68,8 @@
       "description": "Lecture, albums, comptines et jeux de doigts pour les enfants de 0 à 5 ans. Entrée libre.",
       "url": "https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/tapis-de-lecture-au-salon-lire-et-jouer",
       "source": "Médiathèques Cœur d'Essonne",
-      "minAge": null,
-      "maxAge": null,
+      "minAge": 0,
+      "maxAge": 5,
       "lat": 48.611,
       "lon": 2.305,
       "locationApprox": true,
@@ -129,7 +110,7 @@
       "lat": 48.5853,
       "lon": 2.2616,
       "locationApprox": true,
-      "category": "Événement",
+      "category": "Spectacle",
       "familyVerified": true,
       "christmas": true,
       "minAge": null,

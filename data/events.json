@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-12T09:45:04.084Z",
+  "updatedAt": "2026-12-12T12:45:50.676Z",
   "events": [
-    {
-      "title": "3 petits contes",
-      "start": "2026-12-12T10:30:00+01:00",
-      "end": "2026-12-12T11:00:00+01:00",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.822908,
-      "lon": 2.254294,
-      "category": "Spectacle",
-      "familyVerified": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Spectacle de contes et comptines dès 1 an Des histoires incontournables à redécouvrir, à danser et à rire, à chanter ou à dire pour les tout-petits. Les mots rythment les images, les percussions chahutent et les enfants s’amusent.  \nPour le confort de tous, aucune entrée ne sera possible après le début de l'animation. Merci de votre compréhension.",
-      "image": null,
-      "source": "OpenAgenda · agenda 16624806",
-      "url": "https://openagenda.com/mediatheques-issy/events/536601_3-petits-contes",
-      "aiSummary": "À Issy-les-Moulineaux, les tout-petits découvrent un spectacle de contes et comptines rythmé par des percussions. Ils profitent d'histoires incontournables à redécouvrir à travers la danse, le rire et le chant. Cette sortie interactive et musicale éveille les jeunes enfants grâce au mariage des mots et des images."
-    },
-    {
-      "title": "Chanter avec son enfant de 3 à 6 ans",
-      "start": "2026-12-12T10:30:00+01:00",
-      "end": "2026-12-12T12:00:00+01:00",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.824476,
-      "lon": 2.274063,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": 3,
-      "maxAge": 99,
-      "price": null,
-      "description": "Un atelier ludique ouvert aux parents, père et mère, accompagnés de leur enfant âgé de 3 à 6 ans, animé par Marie-Anne Sévin, sur inscription. Dans le cadre de son cycle d'ateliers **L’accueil du bébé et du jeune enfant**, l'Espace Parent-Enfant vous accueille à l'Espace Andrée Chedid pour un atelier :\n\n### Chanter avec son enfant, animé par Marie-Anne Sévin, samedi 12 décembre 2026 de 10h30 à 12h\n\nOffrez-vous le bonheur de juste chanter... en famille avec votre enfant âgé de 3 à 6 ans !\n\nLors de ces ateliers ludiques, vous serez amenés à explorer les sons, les rythmes, les chants et à découvrir votre musicien intérieur avec votre enfant.\n\nPartager l’harmonie musicale le temps d’un atelier, c’est aussi rapporter un peu d’harmonie à la maison. Pendant 1h30, vous travaillerez sur le corps, la voix, le mouvement, vous jouerez et créerez des orchestres éphémères, partagerez les chants sans recherche de performance, simplement dans le plaisir de la musique ; ne dit-on pas : jouer de la musique ?\n\nCet atelier animé par [Marie-Anne Sévin](https://marieannesevinee.wordpress.com/), musicienne en animation relationnelle, s’adresse aux enfants de 3 à 6 ans accompagnés par au moins un parent.\n\nInscription par téléphone au 01 41 23 92 20 ou par mail [espaceparent-enfant@clavim.asso.fr](mailto:espaceparent-enfant@clavim.asso.fr)",
-      "image": null,
-      "source": "OpenAgenda · agenda 65333215",
-      "url": "https://openagenda.com/espaceparentenfant/events/32174185_chanter-avec-son-enfant-de-3-a-6-ans-6752524",
-      "aiSummary": "À l 'Espace Andrée Chedid d'Issy-les-Moulineaux, cet atelier ludique invite les parents et leurs enfants de 3 à 6 ans à explorer ensemble les sons, les rythmes et le chant. Guidés par Marie-Anne Sévin, les participants jouent avec leur corps et leur voix pour créer des orchestres éphémères. Ce moment de partage musical favorise le plaisir de la musique en famille, sans recherche de performance."
-    },
     {
       "title": "Marché de Noël",
       "start": "2026-12-12T11:00:00+01:00",
@@ -54,24 +18,6 @@
       "source": "OpenAgenda · agenda 98961436",
       "url": "https://openagenda.com/bievres/events/28502858_marche-de-noel-1641721",
       "aiSummary": "À Vauboyen, profitez en famille du traditionnel marché de Noël pour découvrir les créations des artisans et vous régaler de gourmandises. Les enfants pourront chausser leurs patins sur une patinoire synthétique, rencontrer le Père Noël et participer à une jolie retraite aux flambeaux menant à un feu d'artifice."
-    },
-    {
-      "title": "Les P'tits Ateliers : éveil musical",
-      "start": "2026-12-12T11:00:00+01:00",
-      "end": "2026-12-12T11:30:00+01:00",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.825996,
-      "lon": 2.270226,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": 0,
-      "maxAge": 3,
-      "price": null,
-      "description": "Séance d’éveil musical pour les tout petits (0 à 3 ans) par Marie-Laure Fessler, musicienne.\nQue ce soit avec des objets du quotidien, la voix, des petites percussions ou de plus grands instruments, tout est prétexte à jouer ensemble avec les sons et les transformer en jeu musical. C’est par le plaisir et le jeu partagé que l’enfant s’éveille à la musique. L'atelier d'éveil musical est un moment privilégié de partage parent-enfant en musique.",
-      "image": null,
-      "source": "OpenAgenda · agenda 16624806",
-      "url": "https://openagenda.com/mediatheques-issy/events/78199011_les-ptits-ateliers-eveil-musical-8825661",
-      "aiSummary": "À Issy-les-Moulineaux, les tout-petits de 0 à 3 ans découvrent l'univers sonore aux côtés de la musicienne Marie-Laure Fessler. À travers des objets du quotidien, leur voix, des percussions et divers instruments, ils s'initient à la musique en s'amusant. Cet atelier offre un moment privilégié de partage et de complicité en musique entre l'enfant et son parent."
     },
     {
       "title": "Atelier d'écriture",

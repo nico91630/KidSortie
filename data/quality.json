@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-12-12T12:46:54.624Z",
+  "sources": [
+    {
+      "name": "events",
+      "read": 60,
+      "valid": 59,
+      "near10": 0,
+      "near20": 2,
+      "updatedAt": "2026-12-12T12:45:50.676Z"
+    },
+    {
+      "name": "paris",
+      "read": 800,
+      "valid": 331,
+      "near10": 0,
+      "near20": 0,
+      "updatedAt": "2026-12-12T12:45:56.319Z"
+    },
+    {
+      "name": "essonne",
+      "read": 5,
+      "valid": 4,
+      "near10": 1,
+      "near20": 2,
+      "updatedAt": "2026-12-12T12:46:17.734Z"
+    },
+    {
+      "name": "familinparis",
+      "read": 0,
+      "valid": 0,
+      "near10": 0,
+      "near20": 0,
+      "updatedAt": "2026-12-12T12:46:24.888Z"
+    },
+    {
+      "name": "noel",
+      "read": 81,
+      "valid": 10,
+      "near10": 5,
+      "near20": 10,
+      "updatedAt": "2026-12-12T12:46:46.248Z"
+    },
+    {
+      "name": "local",
+      "read": 6,
+      "valid": 6,
+      "near10": 6,
+      "near20": 6,
+      "updatedAt": "2026-12-12T12:46:27.405Z"
+    },
+    {
+      "name": "evasion",
+      "read": 4,
+      "valid": 1,
+      "near10": 0,
+      "near20": 1,
+      "updatedAt": "2026-12-12T12:46:53.470Z"
+    },
+    {
+      "name": "spectacles",
+      "read": 2,
+      "valid": 2,
+      "near10": 2,
+      "near20": 2,
+      "updatedAt": "2026-12-12T12:46:54.521Z"
+    }
+  ],
+  "summary": {
+    "validEvents": 365,
+    "near10": 14,
+    "near20": 22,
+    "between20And40": 343,
+    "near20Christmas": 19,
+    "near20Shows": 5
+  }
+}
