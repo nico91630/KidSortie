@@ -47,13 +47,13 @@ function parseDate(text){
 }
 function townOf(text){const n=norm(text);const k=townKeys.find(x=>n.includes(x));return k?towns[k]:null}
 const trusted=[
- {title:"Festi'Village de Noël",city:"La Norville",start:"2026-12-12T10:00:00+01:00",end:"2026-12-13T16:30:00+01:00",dateOnly:true,description:"Jeux pour les enfants, ateliers créatifs, spectacles et rencontre avec le Père Noël. Les 12 et 13 décembre.",url:"https://www.lanorville91.fr/agenda/festivillage-de-noel/",source:"Ville de La Norville"},
- {title:"Marché de Noël d'Arpajon",city:"Arpajon",start:"2026-12-12T10:00:00+01:00",end:"2026-12-13T18:00:00+01:00",description:"Marché de Noël et animations place du Marché. Samedi 10h-19h, dimanche 10h-18h.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon"},
- {title:"3 p'tites notes",city:"Brétigny-sur-Orge",start:"2026-12-12T11:00:00+01:00",end:"2026-12-12T11:30:00+01:00",description:"Éveil musical pour les tout-petits à la médiathèque Marguerite Duras.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/3-ptites-notes-12",source:"Médiathèques Cœur d'Essonne"},
- {title:"Modu'Laz Noël",city:"Longpont-sur-Orge",start:"2026-12-12T14:00:00+01:00",end:"2026-12-12T16:00:00+01:00",description:"Atelier autour de Noël à la médiathèque de Longpont-sur-Orge.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/atelier/modulaz-noel",source:"Médiathèques Cœur d'Essonne"},
- {title:"Tapis de lecture au salon Lire et Jouer",city:"Brétigny-sur-Orge",start:"2026-12-12T14:00:00+01:00",end:"2026-12-12T18:00:00+01:00",description:"Découverte d'histoires et animations autour de la lecture à la médiathèque Marguerite Duras.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/tapis-de-lecture-au-salon-lire-et-jouer",source:"Médiathèques Cœur d'Essonne"},
- {title:"Théâtre : On a volé Noël !",city:"La Norville",start:"2026-12-16T17:00:00+01:00",end:"2026-12-16T17:00:00+01:00",description:"Spectacle de théâtre sur le thème de Noël à La Norville.",url:"https://www.lanorville91.fr/agenda/theatre-on-a-vole-noel/",source:"Ville de La Norville"},
- {title:"Patinoire de Noël d'Arpajon",city:"Arpajon",start:"2026-12-16T11:00:00+01:00",end:"2026-12-31T20:00:00+01:00",dateOnly:true,description:"Patinoire du 16 au 31 décembre, place du Marché. Tarif officiel : 3 € pour 20 minutes, patins inclus. Horaires à vérifier.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon",price:3},
+ {title:"Festi'Village de Noël",city:"La Norville",start:"2026-12-12T10:00:00+01:00",end:"2026-12-13T16:30:00+01:00",dateOnly:true,description:"Jeux pour enfants, ateliers créatifs, spectacles, manèges et rencontre avec le Père Noël.",url:"https://www.lanorville91.fr/agenda/festivillage-de-noel/",source:"Ville de La Norville"},
+ {title:"Marché de Noël d'Arpajon",city:"Arpajon",start:"2026-12-12T10:00:00+01:00",end:"2026-12-13T18:00:00+01:00",description:"Marché de Noël et animations place du Marché. Samedi 10h-19h et dimanche 10h-18h.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon"},
+ {title:"3 p'tites notes",city:"Brétigny-sur-Orge",start:"2026-12-12T11:00:00+01:00",end:"2026-12-12T11:30:00+01:00",description:"Éveil musical pour les 0 à 5 ans à la médiathèque Marguerite Duras, sur réservation.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/3-ptites-notes-12",source:"Médiathèques Cœur d'Essonne",minAge:0,maxAge:5},
+ {title:"Modu'Laz Noël",city:"Longpont-sur-Orge",start:"2026-12-12T14:00:00+01:00",end:"2026-12-12T16:00:00+01:00",description:"Atelier pour fabriquer une décoration de Noël à la découpeuse laser, dès 8 ans. Entrée libre.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/atelier/modulaz-noel",source:"Médiathèques Cœur d'Essonne",minAge:8},
+ {title:"Tapis de lecture au salon Lire et Jouer",city:"Brétigny-sur-Orge",start:"2026-12-12T14:00:00+01:00",end:"2026-12-12T18:00:00+01:00",description:"Lecture, albums, comptines et jeux de doigts pour les enfants de 0 à 5 ans. Entrée libre.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/tapis-de-lecture-au-salon-lire-et-jouer",source:"Médiathèques Cœur d'Essonne",minAge:0,maxAge:5},
+ {title:"Théâtre : On a volé Noël !",city:"La Norville",start:"2026-12-16T17:00:00+01:00",end:"2026-12-16T18:00:00+01:00",description:"Un spectacle féerique pour enfants à la salle Pablo Picasso : magie, rires et poésie.",url:"https://www.lanorville91.fr/agenda/theatre-on-a-vole-noel/",source:"Ville de La Norville"},
+ {title:"Patinoire de Noël d'Arpajon",city:"Arpajon",start:"2026-12-16T11:00:00+01:00",end:"2026-12-31T20:00:00+01:00",dateOnly:true,description:"Patinoire synthétique place du Marché du 16 au 31 décembre. Tarif annoncé : 3 € pour 20 minutes, patins inclus. Vérifier les horaires.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon",price:3}
 ];
 function wrap(x){
  const t=townOf(x.city);if(!t)return null;
@@ -87,7 +87,7 @@ try{
    const html=await fetchPage(url);checked++;
    const title=decode((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)||[])[1])||decode((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)||[])[1]).split('|')[0];
    const body=decode(html);
-   const city=townOf(body.slice(0,3000))||townOf(body);
+   const city=townOf([title,decode((html.match(/<meta[^>]*name=[\"']description[\"'][^>]*content=[\"']([^\"']+)/i)||[])[1])].join(' '));
    const snippet=body.slice(0,550);
    if(!city||!familyRelevant({title,description:snippet}))continue;
    const bodyDates=parseDate(body.slice(0,2600));
