@@ -53,7 +53,7 @@ test('le logo et icône PWA portent la nouvelle identité',()=>{
  const logo=fs.readFileSync('icons/kidsorties-logo.svg','utf8');
  const icon=fs.readFileSync('icons/kidsorties.svg','utf8');
  const manifest=JSON.parse(fs.readFileSync('manifest.webmanifest','utf8'));
- assert.ok(logo.includes('visage souriant'));
- assert.ok(icon.includes('visage enfant souriant'));
- assert.ok(manifest.icons.some(i=>i.src.includes('kidsorties.svg?v=3')));
+ assert.ok(logo.includes('Billet jaune souriant'));
+ assert.ok(icon.includes('ticket jaune souriant'));
+ assert.ok(manifest.icons.some(i=>i.src.includes('kidsorties.svg?v=4')));
 });
