@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:49:10.861Z",
+  "updatedAt": "2026-12-12T08:58:40.873Z",
   "source": "Ville de Paris, ODbL",
   "events": [
     {
@@ -860,7 +860,8 @@
       "url": "https://www.paris.fr/evenements/collecte-de-boites-de-noel-solidaires-au-carreau-du-temple-128436",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l'occasion des fêtes de Noël, démontrez votre solidarité pour apporter un peu de lumière et de chaleur pour les personnes en situation de précarité !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg",
+      "aiSummary": "Pour les fêtes de Noël, participez à une action de solidarité au Carreau du Temple afin d'apporter un peu de lumière et de chaleur aux personnes en situation de précarité. Cette sortie sensibilisante permet aux enfants de s'impliquer dans une belle démarche d'entraide et de générosité en famille."
     },
     {
       "title": "Le marché de Noël de Bercy et sa forêt enchantée",
@@ -877,7 +878,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -894,7 +896,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Marché et village de Noël suisse à la Villette",
@@ -911,7 +914,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
@@ -945,7 +949,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Parcours de Noël des Artisans de Belleville",
@@ -962,7 +967,8 @@
       "url": "https://www.paris.fr/evenements/parcours-de-noel-des-artisans-de-belleville-128546",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 5 au 23 décembre, rendez-vous à Belleville pour un Noël chaleureux autour de la créativité et des savoir-faire !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png",
+      "aiSummary": "Du 5 au 23 décembre, le quartier de Belleville se met à l'heure de Noël en mettant à l'honneur la créativité et les savoir-faire artisanaux. Les familles pourront ainsi profiter d'un parcours chaleureux et découvrir différentes réalisations locales. Cette sortie originale invite petits et grands à explorer l'artisanat sous un autre angle à l'approche des fêtes de fin d'année."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -997,7 +1003,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -1015,23 +1022,6 @@
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Bienvenue au plus grand village de Noël d'Île-de-France !",
       "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d0acc1c73916317b5c261bf9814a3bff.jpg"
-    },
-    {
-      "title": "Samedi des tout-petits",
-      "start": "2026-12-12T10:15:00+02:00",
-      "end": "2026-12-12T10:55:00+02:00",
-      "city": "Paris",
-      "lat": 48.88486,
-      "lon": 2.382934,
-      "category": "Loisir",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.paris.fr/evenements/samedi-des-tout-petits-123218",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Un temps de lecture pour les tout-petits et celles et ceux qui les accompagnent.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/09/22/huge-2f99f32496805e7b2a43a80c99beee3b.jpg"
     },
     {
       "title": "Spectacle - Une amitié",
@@ -1154,7 +1144,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Spectacle de Noël",
@@ -1171,7 +1162,8 @@
       "url": "https://www.paris.fr/evenements/spectacle-de-noel-manger-d-accord-mais-etre-mange-c-est-tout-de-suite-moins-amusant-124264",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "A l'approche des fêtes de fin d'année, la bibliothèque des Batignolles, la Maison Gacha et Bibata Roamba, conteuse, comédienne et guide-conférencière originaire du Burkina Faso, vous proposent un conte musical à savourer en famille",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/28/huge-11883ab63a128a874fe2c39ca1232548.png"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/28/huge-11883ab63a128a874fe2c39ca1232548.png",
+      "aiSummary": "À la bibliothèque des Batignolles à Paris, plongez dans l'ambiance des fêtes avec un conte musical familial. Guidés par la comédienne et conteuse Bibata Roamba, originaire du Burkina Faso, petits et grands partagent un moment culturel chaleureux et dépaysant, idéal pour patienter avant Noël."
     },
     {
       "title": "Heure du conte mensuelle pour les tout-petits",
@@ -1206,7 +1198,8 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSchyzsI1XP37hyWT_bF7h6XpZYd2Jgh7PXyF1RrXxOcmyrhxQ/viewform",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Confectionner un calendrier de l'avent durable qui comptera 7 poches décorées représentant l'avant dernière semaine de Noël et des petites surprises réalisées grâce au design numérique et aux machines du Fablab (Cricut, imprimantes 3D, Graveuse laser).",
-      "image": "https://cdn.paris.fr/qfapv4/2025/09/15/huge-d4cdb327ea8e0c13efc150ed11230272.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/09/15/huge-d4cdb327ea8e0c13efc150ed11230272.jpg",
+      "aiSummary": "À Paris, les enfants confectionnent un calendrier de l'avent durable composé de sept poches décorées pour la fin d'année. Ils créent de petites surprises grâce au design numérique et aux machines du Fablab, comme la découpeuse Cricut, les imprimantes 3D et la graveuse laser. Cette activité stimule leur créativité tout en leur initiant aux technologies de fabrication moderne."
     },
     {
       "title": "Klin d’œil, 5e édition spéciale Noël du marché de créateur·rices au Carreau du Temple",
@@ -1223,7 +1216,8 @@
       "url": "https://weez.li/QALGVDCB",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché créatif de Klin d’œil revient pour une cinquième édition spéciale Noël, en plein cœur de la Halle du Carreau du Temple !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/24/huge-a6c1a37d9cdffc5d8b87e89ae9ee93a3.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/24/huge-a6c1a37d9cdffc5d8b87e89ae9ee93a3.jpg",
+      "aiSummary": "La Halle du Carreau du Temple à Paris accueille la cinquième édition du marché de créateur·rices de Klin d’œil pour les fêtes de fin d'année. Les familles pourront y découvrir une sélection d'artisanat et de créations originales dans un lieu emblématique. Cette sortie chaleureuse est idéale pour flâner et dénicher des cadeaux uniques à l'approche de Noël."
     },
     {
       "title": "Spectacle pour enfants \"Le voyage de Plume\"",
@@ -1275,7 +1269,8 @@
       "url": "https://www.paris.fr/evenements/pop-up-de-noel-a-la-galerie-des-ateliers-de-paris-127682",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Les résidents des Ateliers de Paris et les artisans du Label \"Fabriqué à Paris\" mettront en vente leurs créations tous les week-ends du 26 novembre au 20 décembre à la Galerie des Ateliers de Paris",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg",
+      "aiSummary": "À la Galerie des Ateliers de Paris, les familles découvrent et achètent des créations originales proposées par les artisans locaux et les résidents du lieu. Ce pop-up de Noël met en avant le savoir-faire du label \"Fabriqué à Paris\" lors de rendez-vous ouverts tous les week-ends du 26 novembre au 20 décembre."
     },
     {
       "title": "en compagnie d'Eos",
@@ -1848,7 +1843,8 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSchyzsI1XP37hyWT_bF7h6XpZYd2Jgh7PXyF1RrXxOcmyrhxQ/viewform",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Confectionner un calendrier de l'avent durable qui comptera 7 poches décorées représentant l'avant dernière semaine de Noël et des petites surprises réalisées grâce au design numérique et aux machines du Fablab (Cricut, imprimantes 3D, Graveuse laser).",
-      "image": "https://cdn.paris.fr/qfapv4/2025/09/15/huge-d4cdb327ea8e0c13efc150ed11230272.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/09/15/huge-d4cdb327ea8e0c13efc150ed11230272.jpg",
+      "aiSummary": "À Paris, les enfants confectionnent un calendrier de l'avent durable composé de sept poches décorées pour la fin d'année. Ils créent de petites surprises grâce au design numérique et aux machines du Fablab, comme la découpeuse Cricut, les imprimantes 3D et la graveuse laser. Cette activité stimule leur créativité tout en leur initiant aux technologies de fabrication moderne."
     },
     {
       "title": "Club Créa - octobre - décembre",
@@ -2447,7 +2443,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -2464,7 +2461,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Marché de Noël alsacien de la Gare de l'Est",
@@ -2499,7 +2497,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -2516,7 +2515,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Ateliers en famille Danse-Yoga parent-enfant 3-5 ans",
@@ -2551,7 +2551,8 @@
       "url": "https://www.paris.fr/evenements/parcours-de-noel-des-artisans-de-belleville-128546",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 5 au 23 décembre, rendez-vous à Belleville pour un Noël chaleureux autour de la créativité et des savoir-faire !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png",
+      "aiSummary": "Du 5 au 23 décembre, le quartier de Belleville se met à l'heure de Noël en mettant à l'honneur la créativité et les savoir-faire artisanaux. Les familles pourront ainsi profiter d'un parcours chaleureux et découvrir différentes réalisations locales. Cette sortie originale invite petits et grands à explorer l'artisanat sous un autre angle à l'approche des fêtes de fin d'année."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -2586,7 +2587,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
@@ -2637,7 +2639,8 @@
       "url": "https://weez.li/QALGVDCB",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché créatif de Klin d’œil revient pour une cinquième édition spéciale Noël, en plein cœur de la Halle du Carreau du Temple !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/24/huge-a6c1a37d9cdffc5d8b87e89ae9ee93a3.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/24/huge-a6c1a37d9cdffc5d8b87e89ae9ee93a3.jpg",
+      "aiSummary": "La Halle du Carreau du Temple à Paris accueille la cinquième édition du marché de créateur·rices de Klin d’œil pour les fêtes de fin d'année. Les familles pourront y découvrir une sélection d'artisanat et de créations originales dans un lieu emblématique. Cette sortie chaleureuse est idéale pour flâner et dénicher des cadeaux uniques à l'approche de Noël."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -2707,7 +2710,8 @@
       "url": "https://www.paris.fr/evenements/pop-up-de-noel-a-la-galerie-des-ateliers-de-paris-127682",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Les résidents des Ateliers de Paris et les artisans du Label \"Fabriqué à Paris\" mettront en vente leurs créations tous les week-ends du 26 novembre au 20 décembre à la Galerie des Ateliers de Paris",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg",
+      "aiSummary": "À la Galerie des Ateliers de Paris, les familles découvrent et achètent des créations originales proposées par les artisans locaux et les résidents du lieu. Ce pop-up de Noël met en avant le savoir-faire du label \"Fabriqué à Paris\" lors de rendez-vous ouverts tous les week-ends du 26 novembre au 20 décembre."
     },
     {
       "title": "Ateliers en duo Parent-Enfant Danse 18 mois-3 ans",
@@ -3403,7 +3407,8 @@
       "url": "https://www.paris.fr/evenements/collecte-de-boites-de-noel-solidaires-au-carreau-du-temple-128436",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l'occasion des fêtes de Noël, démontrez votre solidarité pour apporter un peu de lumière et de chaleur pour les personnes en situation de précarité !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg",
+      "aiSummary": "Pour les fêtes de Noël, participez à une action de solidarité au Carreau du Temple afin d'apporter un peu de lumière et de chaleur aux personnes en situation de précarité. Cette sortie sensibilisante permet aux enfants de s'impliquer dans une belle démarche d'entraide et de générosité en famille."
     },
     {
       "title": "Le marché de Noël de Bercy et sa forêt enchantée",
@@ -3420,7 +3425,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -3437,7 +3443,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -3472,7 +3479,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "en compagnie d'Eos",
@@ -3644,7 +3652,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Sport seniors en plein air : Tennis Santé avec La Jeunesse Sportive Européenne Champerret",
@@ -3836,7 +3845,8 @@
       "url": "https://www.paris.fr/evenements/collecte-de-boites-de-noel-solidaires-au-carreau-du-temple-128436",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l'occasion des fêtes de Noël, démontrez votre solidarité pour apporter un peu de lumière et de chaleur pour les personnes en situation de précarité !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg",
+      "aiSummary": "Pour les fêtes de Noël, participez à une action de solidarité au Carreau du Temple afin d'apporter un peu de lumière et de chaleur aux personnes en situation de précarité. Cette sortie sensibilisante permet aux enfants de s'impliquer dans une belle démarche d'entraide et de générosité en famille."
     },
     {
       "title": "Le marché de Noël de Bercy et sa forêt enchantée",
@@ -3853,7 +3863,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -3870,7 +3881,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -3887,7 +3899,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "festival Crok Ciné",
@@ -3939,7 +3952,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "en compagnie d'Eos",
@@ -3973,7 +3987,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -4110,7 +4125,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "La Maison des Petits au CentQuatre",
@@ -4371,7 +4387,8 @@
       "url": "https://www.paris.fr/evenements/collecte-de-boites-de-noel-solidaires-au-carreau-du-temple-128436",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l'occasion des fêtes de Noël, démontrez votre solidarité pour apporter un peu de lumière et de chaleur pour les personnes en situation de précarité !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-6461dd533daf3bf81cbed8c366015b78.jpg",
+      "aiSummary": "Pour les fêtes de Noël, participez à une action de solidarité au Carreau du Temple afin d'apporter un peu de lumière et de chaleur aux personnes en situation de précarité. Cette sortie sensibilisante permet aux enfants de s'impliquer dans une belle démarche d'entraide et de générosité en famille."
     },
     {
       "title": "Le marché de Noël de Bercy et sa forêt enchantée",
@@ -4388,7 +4405,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -4405,7 +4423,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Marché et village de Noël suisse à la Villette",
@@ -4422,7 +4441,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -4439,7 +4459,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Mercredis des tout-petits",
@@ -4492,7 +4513,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "L'heure du conte pour les 0-3 ans",
@@ -4544,7 +4566,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -5380,7 +5403,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -5397,7 +5421,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -5414,7 +5439,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -5449,7 +5475,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "en compagnie d'Eos",
@@ -5483,7 +5510,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -5535,7 +5563,8 @@
       "url": "https://www.paris.fr/evenements/pop-up-de-noel-a-la-galerie-des-ateliers-de-paris-127682",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Les résidents des Ateliers de Paris et les artisans du Label \"Fabriqué à Paris\" mettront en vente leurs créations tous les week-ends du 26 novembre au 20 décembre à la Galerie des Ateliers de Paris",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg",
+      "aiSummary": "À la Galerie des Ateliers de Paris, les familles découvrent et achètent des créations originales proposées par les artisans locaux et les résidents du lieu. Ce pop-up de Noël met en avant le savoir-faire du label \"Fabriqué à Paris\" lors de rendez-vous ouverts tous les week-ends du 26 novembre au 20 décembre."
     },
     {
       "title": "Venez visiter le Village de Noël sur le parvis de l’Hôtel de Ville",
@@ -5655,7 +5684,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "EXPOSITION LA MODE AU MOYEN AGE",
@@ -6024,7 +6054,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -6041,7 +6072,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -6058,7 +6090,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -6093,7 +6126,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "en compagnie d'Eos",
@@ -6127,7 +6161,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -6179,7 +6214,8 @@
       "url": "https://www.paris.fr/evenements/pop-up-de-noel-a-la-galerie-des-ateliers-de-paris-127682",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Les résidents des Ateliers de Paris et les artisans du Label \"Fabriqué à Paris\" mettront en vente leurs créations tous les week-ends du 26 novembre au 20 décembre à la Galerie des Ateliers de Paris",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg",
+      "aiSummary": "À la Galerie des Ateliers de Paris, les familles découvrent et achètent des créations originales proposées par les artisans locaux et les résidents du lieu. Ce pop-up de Noël met en avant le savoir-faire du label \"Fabriqué à Paris\" lors de rendez-vous ouverts tous les week-ends du 26 novembre au 20 décembre."
     },
     {
       "title": "Venez visiter le Village de Noël sur le parvis de l’Hôtel de Ville",
@@ -6317,7 +6353,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "EXPOSITION LA MODE AU MOYEN AGE",
@@ -7553,7 +7590,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -7570,7 +7608,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Marché et village de Noël suisse à la Villette",
@@ -7587,7 +7626,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
@@ -7621,7 +7661,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Parcours de Noël des Artisans de Belleville",
@@ -7638,7 +7679,8 @@
       "url": "https://www.paris.fr/evenements/parcours-de-noel-des-artisans-de-belleville-128546",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 5 au 23 décembre, rendez-vous à Belleville pour un Noël chaleureux autour de la créativité et des savoir-faire !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png",
+      "aiSummary": "Du 5 au 23 décembre, le quartier de Belleville se met à l'heure de Noël en mettant à l'honneur la créativité et les savoir-faire artisanaux. Les familles pourront ainsi profiter d'un parcours chaleureux et découvrir différentes réalisations locales. Cette sortie originale invite petits et grands à explorer l'artisanat sous un autre angle à l'approche des fêtes de fin d'année."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -7673,7 +7715,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -7794,7 +7837,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Heure du Conte",
@@ -7880,7 +7924,8 @@
       "url": "https://www.paris.fr/evenements/pop-up-de-noel-a-la-galerie-des-ateliers-de-paris-127682",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Les résidents des Ateliers de Paris et les artisans du Label \"Fabriqué à Paris\" mettront en vente leurs créations tous les week-ends du 26 novembre au 20 décembre à la Galerie des Ateliers de Paris",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg",
+      "aiSummary": "À la Galerie des Ateliers de Paris, les familles découvrent et achètent des créations originales proposées par les artisans locaux et les résidents du lieu. Ce pop-up de Noël met en avant le savoir-faire du label \"Fabriqué à Paris\" lors de rendez-vous ouverts tous les week-ends du 26 novembre au 20 décembre."
     },
     {
       "title": "en compagnie d'Eos",
@@ -8819,7 +8864,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -8836,7 +8882,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Marché et village de Noël suisse à la Villette",
@@ -8853,7 +8900,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -8870,7 +8918,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Parcours de Noël des Artisans de Belleville",
@@ -8887,7 +8936,8 @@
       "url": "https://www.paris.fr/evenements/parcours-de-noel-des-artisans-de-belleville-128546",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 5 au 23 décembre, rendez-vous à Belleville pour un Noël chaleureux autour de la créativité et des savoir-faire !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-2856e45b83dba08cca44e3707bd7111c.png",
+      "aiSummary": "Du 5 au 23 décembre, le quartier de Belleville se met à l'heure de Noël en mettant à l'honneur la créativité et les savoir-faire artisanaux. Les familles pourront ainsi profiter d'un parcours chaleureux et découvrir différentes réalisations locales. Cette sortie originale invite petits et grands à explorer l'artisanat sous un autre angle à l'approche des fêtes de fin d'année."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -8922,7 +8972,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
@@ -9026,7 +9077,8 @@
       "url": "https://www.paris.fr/evenements/pop-up-de-noel-a-la-galerie-des-ateliers-de-paris-127682",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Les résidents des Ateliers de Paris et les artisans du Label \"Fabriqué à Paris\" mettront en vente leurs créations tous les week-ends du 26 novembre au 20 décembre à la Galerie des Ateliers de Paris",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-9403d3291f138853bdc43ce37ed40e5d.jpg",
+      "aiSummary": "À la Galerie des Ateliers de Paris, les familles découvrent et achètent des créations originales proposées par les artisans locaux et les résidents du lieu. Ce pop-up de Noël met en avant le savoir-faire du label \"Fabriqué à Paris\" lors de rendez-vous ouverts tous les week-ends du 26 novembre au 20 décembre."
     },
     {
       "title": "en compagnie d'Eos",
@@ -9670,7 +9722,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -9687,7 +9740,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -9722,7 +9776,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Stage de cirque parent/enfant",
@@ -9947,7 +10002,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Stage vacances 7/12 ans : Yoga Kids",
@@ -10329,7 +10385,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -10346,7 +10403,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -10363,7 +10421,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Tohu-Bohu chez les Korrigans - Conte musical dès 5 ans",
@@ -10415,7 +10474,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Petite Fanfare de Noël + bruitage #4",
@@ -10518,7 +10578,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Styliste en herbe : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
@@ -10674,7 +10735,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Stage vacances 7/12 ans : Yoga Kids",
@@ -11074,7 +11136,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -11091,7 +11154,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Marché et village de Noël suisse à la Villette",
@@ -11108,7 +11172,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -11125,7 +11190,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Mercredis des tout-petits",
@@ -11178,7 +11244,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Stage de cirque parent/enfant",
@@ -11281,7 +11348,8 @@
       "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -11997,7 +12065,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -12014,7 +12083,8 @@
       "url": "https://www.paris.fr/evenements/village-de-noel-de-vincennes-127145",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le Village de Noël de Vincennes revient pour animer le cœur de la ville à l'approche des fêtes de fin d'année.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/11/24/huge-08ab4939be11c21830a2b7a38bfb6dbf.jpg",
+      "aiSummary": "Le Village de Noël de Vincennes s'installe au cœur de la ville pour enchanter les familles à l'approche des fêtes de fin d'année. Les enfants pourront profiter de cette animation festive et traditionnelle qui plonge petits et grands dans la magie de la saison."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -12031,7 +12101,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -12066,7 +12137,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "en compagnie d'Eos",
@@ -12239,7 +12311,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "EXPOSITION LA MODE AU MOYEN AGE",
@@ -12536,7 +12609,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Paris à l’arraché. Jacques Villeglé et l’art urbain",
@@ -12553,7 +12627,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -12588,7 +12663,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "en compagnie d'Eos",
@@ -12761,7 +12837,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "EXPOSITION LA MODE AU MOYEN AGE",
@@ -13636,7 +13713,8 @@
       "url": "https://www.paris.fr/evenements/bercy-village-et-sa-foret-enchantee-de-noel-127397",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable Forêt enchantée au cœur de Paris.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-bc4dd2348d862c8c607e99ba67d8bcfb.jpg",
+      "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
       "title": "Marché et village de Noël suisse à la Villette",
@@ -13653,7 +13731,8 @@
       "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "La seconde édition du Village de Noël Suisse à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Le Village de Noël suisse fait son retour à Paris - La Villette pour une seconde édition organisée du 28 novembre au 27 décembre 2026. Cette sortie hivernale invite les familles à plonger dans l'ambiance des fêtes grâce à un marché et un village thématique dépaysants."
     },
     {
       "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
@@ -13687,7 +13766,8 @@
       "url": "https://www.carnavalet.paris.fr/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+      "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
     },
     {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
@@ -13722,7 +13802,8 @@
       "url": "https://xmaschampselysees.com/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le marché de Noël des Champs-Élysées fait son grand retour à Paris du 22 novembre 2026 au 4 janvier 2027.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/09/huge-1e41046b2ec7a33ed26e608417059c86.jpg",
+      "aiSummary": "Le célèbre marché de Noël des Champs-Élysées fait son grand retour à Paris pour illuminer la fin d'année. Les visiteurs pourront profiter de cette animation festive incontournable et flâner au cœur de la capitale. Cet événement offre une belle occasion de plonger dans la magie des fêtes en famille le long de la célèbre avenue."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -13966,6 +14047,24 @@
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le ballet magique « Casse-noisette » fait son entrée traditionnelle sur scène en hiver.",
       "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-03d9e0dd8908d139f43dbccf969135b5.png"
+    },
+    {
+      "title": "Secours populaire : déposez des cadeaux neufs pour des enfants dans le besoin",
+      "start": "2026-12-26T15:00:00+02:00",
+      "end": "2026-12-26T19:00:00+02:00",
+      "city": "Paris",
+      "lat": 48.8566869911185,
+      "lon": 2.35157188126248,
+      "category": "Loisir",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": 0,
+      "url": "https://don.secourspopparis.org/PeresNoelverts/",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Cette année, les fêtes de fin d’année seront placées sous le signe de la solidarité : en partenariat avec le Secours populaire français, la Ville de Paris invite les Parisiennes et les Parisiens à déposer des cadeaux au pied du sapin pour les enfants qui en ont le plus besoin.",
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-42454e0c9d186e2b81c6e36810f81229.jpg",
+      "aiSummary": "À Paris, la Ville et le Secours populaire invitent les habitants à participer à un élan de solidarité pour les fêtes. Les participants peuvent déposer des cadeaux neufs au pied d'un sapin afin d'offrir des jouets aux enfants qui en ont le plus besoin. Cette initiative permet de sensibiliser les plus jeunes au partage et à l'entraide tout en soutenant une belle cause locale."
     }
   ]
 }

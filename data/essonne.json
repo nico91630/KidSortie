@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-11T15:22:04.472Z",
+  "updatedAt": "2026-12-12T08:59:03.064Z",
   "source": "Essonne Tourisme",
   "events": [
+    {
+      "title": "Atelier Noël Fablab – Marché Noël durable",
+      "start": "2026-12-12T11:00:00.000Z",
+      "end": "2026-12-12T11:00:00.000Z",
+      "city": "Sainte-Geneviève-des-Bois",
+      "lat": 48.634204,
+      "lon": 2.343833,
+      "category": "Loisir",
+      "familyVerified": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": 0,
+      "description": " ",
+      "image": null,
+      "source": "Essonne Tourisme (Apidae)",
+      "url": "https://www.essonnetourisme.com/p/atelier-noel-fablab-marche-noel-durable/"
+    },
     {
       "title": "Fête des Enfants",
       "start": "2026-12-18T11:00:00.000Z",
