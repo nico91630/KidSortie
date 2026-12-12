@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-12-12T09:00:00Z",
+  "source": "Agenda Évasion FM",
+  "events": [
+    {
+      "title": "Village de Noël Playmobil",
+      "city": "Ballancourt-sur-Essonne",
+      "lat": 48.524,
+      "lon": 2.385,
+      "start": "2026-12-12T10:00:00+01:00",
+      "end": "2026-12-13T18:00:00+01:00",
+      "description": "Animations autour des Playmobil, création de figurines, maquettes géantes et marché de Noël familial, à l’espace Daniel Salvi. Entrée gratuite.",
+      "source": "Évasion FM",
+      "url": "https://www.evasionfm.com/village-de-noel-playmobil",
+      "locationApprox": true,
+      "category": "Événement",
+      "familyVerified": true,
+      "christmas": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": 0,
+      "image": null
+    },
+    {
+      "title": "Marché de Noël de Breuillet",
+      "city": "Breuillet",
+      "lat": 48.564,
+      "lon": 2.175,
+      "start": "2026-12-12T13:00:00+01:00",
+      "end": "2026-12-13T18:00:00+01:00",
+      "description": "Animations gratuites pour les enfants : goûter, maquillage, tours de poney et rencontre du Père Noël. Gymnase François Ruiz.",
+      "source": "Évasion FM",
+      "url": "https://www.evasionfm.com/marche-de-noel-382",
+      "locationApprox": true,
+      "category": "Événement",
+      "familyVerified": true,
+      "christmas": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "image": null
+    },
+    {
+      "title": "Marché de Noël de Marcoussis",
+      "city": "Marcoussis",
+      "lat": 48.64,
+      "lon": 2.229,
+      "start": "2026-12-12T11:00:00+01:00",
+      "end": "2026-12-12T11:00:00+01:00",
+      "description": "Plus de 40 exposants, ateliers pour enfants, concours de décoration de sapins et animations. Horaires de fin à confirmer sur le site.",
+      "source": "Évasion FM",
+      "url": "https://www.evasionfm.com/marche-de-noel-de-marcoussis",
+      "locationApprox": true,
+      "category": "Événement",
+      "familyVerified": true,
+      "christmas": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "image": null
+    }
+  ]
+}
