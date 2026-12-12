@@ -19,6 +19,7 @@ const specific=[
  /\b(?:fete[s]? foraine[s]?|maneges?|carrousel[s]?|kermesse[s]?|chateau[x]? gonflable[s]?|parc[s]? d attractions?)\b/,
  /\b(?:fete des enfants|fete de l enfance|village des enfants|animation[s]? pour enfants?|festival jeune public)\b/,
  /\b(?:ferme pedagogique|parc animalier|jeu[x]? de piste|chasse au tresor|parcours ludique|visite ludique|ludotheque|aire[s]? de jeux|escape game enfants?)\b/,
+ /\b(?:tapis de lecture|p tites notes|petites notes|des petits et des histoires|eveil musical|lectures pour les tout petits|atelier reliure|patinoire de noel|on a vole noel)\b/,
  /\b(?:spectacle de magie pour enfants|atelier parent bebe|conte musical jeunesse|theatre d ombres pour enfants)\b/
 ];
 const explicitAudience=[
