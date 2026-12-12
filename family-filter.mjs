@@ -1,3 +1,4 @@
+import {isNoelFamilyEvent} from './noel-theme.mjs';
 // KidSorties — éligibilité stricte des sorties familiales.
 // "Enfant" cité dans un article ne suffit pas : une activité réellement adaptée doit être identifiable.
 const norm=value=>String(value??'').toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
@@ -39,6 +40,8 @@ export function familyRelevant(e){
  if(e.minAge!=null && Number(e.minAge)>12)return false;
  // Une destination explicitement enfant (titre, catégorie ou phrase de présentation).
  if(any(title,specific))return true;
+ // Un événement de Noël avec une animation enfant identifiée est admissible.
+ if(isNoelFamilyEvent(e))return true;
  // Pour une activité à durée ponctuelle, accepter une preuve enfant explicite + type d'activité.
  if(any(title,eventKind)&&any([title,tags].join(' '),explicitAudience))return true;
  // Le descriptif seul est admis uniquement si l'âge/public enfant y est clairement formulé.
