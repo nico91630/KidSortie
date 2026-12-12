@@ -130,6 +130,17 @@ dialog::backdrop{background:#07091acb;backdrop-filter:blur(6px)}
 .kids-pin span{display:grid;place-items:center;width:39px;height:39px;font-size:21px;border-radius:20px 20px 20px 5px;transform:rotate(-35deg);background:linear-gradient(140deg,#a767f5,#7041c3);border:2px solid #e6c6ff;box-shadow:0 0 12px #a570ff70}
 .kids-pin span::first-letter{transform:rotate(35deg)}
 #mapPanel:after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:18px;box-shadow:inset 0 0 24px #6d4bb829;z-index:500}
+
+#mapPanel{position:relative;min-height:380px}
+.local-map-top{display:flex;align-items:center;justify-content:space-between;padding:15px 16px;font-size:12px;background:#1a2138;color:#eee4ff;gap:12px}
+.local-map-top span{font-size:10px;color:#acaad4}
+.local-map-canvas{position:relative;height:calc(100% - 93px);min-height:280px;overflow:hidden;background:radial-gradient(circle at 54% 46%,#2d4265,#16213b 56%,#11192d)}
+.local-map-canvas>svg{width:100%;height:100%;position:absolute;inset:0}
+.local-map-pin,.local-map-center{position:absolute;transform:translate(-50%,-50%);z-index:2}
+.local-map-pin{border:2px solid #e6c6ff;background:linear-gradient(130deg,#a767f5,#7041c3);color:#fff;border-radius:22px;width:37px;height:37px;font-size:19px;box-shadow:0 3px 13px #08051bc0}
+.local-map-center{width:16px;height:16px;border:3px solid white;border-radius:50%;box-shadow:0 0 0 7px #7380e067;color:#ad91ff;background:#8876ed;font-size:0}
+.local-map-label{position:absolute;left:48%;top:54%;font-size:12px;font-weight:800;color:#e8e4ff;text-shadow:0 2px 6px #000;pointer-events:none}
+.local-map-foot{padding:9px 14px;color:#a6a8c4;font-size:10px;background:#171c32}
 </style></head>
 <body><header><div class="bar"><a class="brand" href="./" aria-label="KidSorties — Accueil"><img class="brand-logo" src="./icons/kidsorties-logo.svg" alt="KidSorties" width="181" height="44"><span class="brand-version">7.0</span></a><span class="location">📍 Brétigny-sur-Orge · <span id="headerRadius">20</span> km</span><button id="installApp" type="button" hidden>⬇ Installer</button></div></header>
 <main>
@@ -393,43 +404,88 @@ document.querySelectorAll('[data-shortcut]').forEach(b=>b.addEventListener('clic
  document.querySelector('.section-head').scrollIntoView({behavior:'smooth',block:'start'})
 }));
 let mapDrawId=0;
+
 async function loadLeaflet(){
  if(window.L)return window.L;
  if(leafletLoading)return leafletLoading;
- leafletLoading=new Promise((resolve,reject)=>{
-  const css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.append(css);
-  const script=document.createElement('script');script.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-  script.onload=()=>window.L?resolve(window.L):reject(Error('Bibliothèque de carte indisponible'));
-  script.onerror=()=>reject(Error('Chargement de la carte impossible'));
-  document.head.append(script);
- }).catch(error=>{leafletLoading=null;throw error});
+ leafletLoading=(async()=>{
+  const css=document.createElement('link');css.rel='stylesheet';css.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css';document.head.append(css);
+  for(const src of ['https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js','https://unpkg.com/leaflet@1.9.4/dist/leaflet.js']){
+   try{
+    await new Promise((resolve,reject)=>{
+     const script=document.createElement('script');script.src=src;script.async=true;
+     const timer=setTimeout(()=>{script.remove();reject(Error('Délai dépassé'))},6500);
+     script.onload=()=>{clearTimeout(timer);window.L?resolve():reject(Error('Chargement incomplet'))};
+     script.onerror=()=>{clearTimeout(timer);reject(Error('CDN inaccessible'))};document.head.append(script);
+    });
+    if(window.L)return window.L;
+   }catch(error){console.warn('Carte :',src,error.message)}
+  }
+  throw Error('Aucun fournisseur Leaflet accessible');
+ })().catch(error=>{leafletLoading=null;throw error});
  return leafletLoading;
+}
+function mapFallback(list,message){
+ const panel=$('mapPanel');panel.replaceChildren();
+ const header=el('div','local-map-top');header.append(el('strong','','📍 Autour de Brétigny'),el('span','',message||'Repères des sorties à proximité'));panel.append(header);
+ const canvas=el('div','local-map-canvas');
+ const grid=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ grid.setAttribute('viewBox','0 0 360 430');grid.setAttribute('preserveAspectRatio','none');grid.setAttribute('aria-hidden','true');
+ grid.innerHTML='<defs><pattern id="localmapgrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#455375" stroke-width=".8" opacity=".45"/></pattern></defs><rect width="360" height="430" fill="url(#localmapgrid)"/><path d="M-20 240 Q100 160 190 265 T400 225" fill="none" stroke="#375783" stroke-width="22" opacity=".3"/><path d="M40 -10 L320 450 M-20 350 Q180 230 370 385 M-30 70 Q180 145 380 55" stroke="#8774b0" stroke-width="3" opacity=".4" fill="none"/>';
+ canvas.append(grid);
+ const valid=list.filter(e=>Number.isFinite(Number(e.lat))&&Number.isFinite(Number(e.lon))&&Math.abs(Number(e.lat))<=90&&Math.abs(Number(e.lon))<=180);
+ const coords=[{lat:48.611,lon:2.305},...valid];const lats=coords.map(e=>Number(e.lat)),lons=coords.map(e=>Number(e.lon));
+ const loLat=Math.min(...lats)-.015,hiLat=Math.max(...lats)+.015,loLon=Math.min(...lons)-.02,hiLon=Math.max(...lons)+.02;
+ const pos=e=>({x:8+84*(Number(e.lon)-loLon)/(hiLon-loLon),y:8+84*(hiLat-Number(e.lat))/(hiLat-loLat)});
+ const origin=pos({lat:48.611,lon:2.305}),center=el('div','local-map-center','●');
+ center.style.left=origin.x+'%';center.style.top=origin.y+'%';center.title='Brétigny-sur-Orge';canvas.append(center);
+ for(const e of valid.slice(0,90)){
+  const p=pos(e),btn=el('button','local-map-pin',e.kind==='place'?'🌳':e.category==='Spectacle'?'🎭':e.christmas?'🎄':'📍');
+  btn.type='button';btn.style.left=p.x+'%';btn.style.top=p.y+'%';btn.title=e.title+' · '+e.city;
+  btn.setAttribute('aria-label','Afficher '+e.title);
+  btn.addEventListener('click',()=>e.kind==='place'?openPlace(e):openDetail(e));canvas.append(btn);
+ }
+ canvas.append(el('span','local-map-label','Brétigny-sur-Orge'));
+ panel.append(canvas);
+ const foot=el('div','local-map-foot','Carte schématique hors connexion · Positions approximatives selon les données disponibles');
+ panel.append(foot);
 }
 async function renderMap(list){
  const drawId=++mapDrawId,panel=$('mapPanel');
+ // Une carte locale reste disponible même si les CDN de cartographie sont bloqués.
+ if(!map)mapFallback(list,'Chargement de la carte détaillée…');
  try{
-  const L=await loadLeaflet();if(!mapMode||drawId!==mapDrawId)return;
+  const L=await loadLeaflet();
+  if(!mapMode||drawId!==mapDrawId)return;
   if(!map){
-   panel.replaceChildren();map=L.map(panel,{scrollWheelZoom:false}).setView([48.611,2.305],10);
-   L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© OpenStreetMap contributors · © CARTO'}).addTo(map);
-   mapLayer=L.layerGroup().addTo(map)
+   panel.replaceChildren();
+   map=L.map(panel,{scrollWheelZoom:false,zoomControl:true}).setView([48.611,2.305],11);
+   const mainTiles=L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© OpenStreetMap contributors · © CARTO'}).addTo(map);
+   const fallbackTiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'});
+   let fallbackStarted=false;
+   mainTiles.on('tileerror',()=>{if(!fallbackStarted){fallbackStarted=true;map.removeLayer(mainTiles);fallbackTiles.addTo(map)}});
+   mapLayer=L.layerGroup().addTo(map);
   }
-  map.invalidateSize();mapLayer.clearLayers();
-  const bounds=[];
+  requestAnimationFrame(()=>{if(map&&mapMode)map.invalidateSize()});
+  mapLayer.clearLayers();const bounds=[];
   for(const e of list.slice(0,300)){
    const p=[Number(e.lat),Number(e.lon)];if(!Number.isFinite(p[0])||!Number.isFinite(p[1]))continue;
    bounds.push(p);
-   const icon=String(e.category||'')==='Spectacle'?'🎭':e.christmas?'🎄':/nature|forêt|parc/i.test(e.category||'')?'🌳':/ferme|animaux/i.test(e.title+' '+e.category)?'🐐':'🎨';
+   const icon=e.kind==='place'?'🌳':e.christmas?'🎄':e.category==='Spectacle'?'🎭':/animaux|ferme/i.test(e.title+' '+e.category)?'🐐':'🎨';
    const markerIcon=L.divIcon({className:'kids-pin',html:'<span>'+icon+'</span>',iconSize:[40,45],iconAnchor:[20,42],popupAnchor:[0,-38]});
    const marker=L.marker(p,{icon:markerIcon}),popup=document.createElement('div');
    const heading=document.createElement('strong');heading.textContent=e.title;
    const info=document.createElement('p');info.textContent=(e.city||'')+' · '+Math.round(eventCore.distanceKm(e))+' km';
-   const open=document.createElement('button');open.textContent='Voir cette sortie';open.type='button';open.addEventListener('click',()=>e.kind==='place'?openPlace(e):openDetail(e,false));
+   const open=document.createElement('button');open.textContent='Voir cette sortie';open.type='button';open.addEventListener('click',()=>e.kind==='place'?openPlace(e):openDetail(e));
    popup.append(heading,info,open);marker.bindPopup(popup);mapLayer.addLayer(marker);
   }
-  if(bounds.length)map.fitBounds(bounds,{padding:[20,20],maxZoom:12});
-  else map.setView([48.611,2.305],10)
- }catch(err){panel.replaceChildren();panel.append(el('div','map-fallback','Carte indisponible sans connexion. Utilisez le fil des sorties.'));console.warn(err)}
+  if(bounds.length)map.fitBounds(bounds,{padding:[22,22],maxZoom:13});
+  else map.setView([48.611,2.305],11);
+ }catch(err){
+  if(drawId!==mapDrawId||!mapMode)return;
+  console.warn('Carte détaillée indisponible : affichage de la carte locale',err);
+  mapFallback(list,'Carte locale disponible · connexion limitée');
+ }
 }
 async function loadOutings(){
  const names=['./data/events.json','./data/paris.json','./data/essonne.json','./data/familinparis.json','./data/noel.json','./data/local.json','./data/evasion.json','./data/spectacles.json'];
