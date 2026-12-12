@@ -57,7 +57,7 @@ const trusted=[
 ];
 function wrap(x){
  const t=townOf(x.city);if(!t)return null;
- return {...x,lat:t.lat,lon:t.lon,locationApprox:true,category:/spectacle|marionnette|conte/i.test(x.title)?'Spectacle':/lecture|histoire|atelier|patinoire/i.test(x.title)?'Loisir':'Événement',familyVerified:true,christmas:isNoelFamilyEvent(x),minAge:null,maxAge:null,price:x.price??null,image:null}
+ return {...x,lat:t.lat,lon:t.lon,locationApprox:true,category:/spectacle|théâtre|marionnette|conte/i.test(x.title)?'Spectacle':/lecture|histoire|atelier|patinoire|éveil|musical|notes/i.test(x.title)?'Loisir':'Événement',familyVerified:true,christmas:isNoelFamilyEvent(x),minAge:x.minAge??null,maxAge:x.maxAge??null,price:x.price??null,image:null}
 }
 const urls=[
  'https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme',
