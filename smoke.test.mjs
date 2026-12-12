@@ -40,3 +40,20 @@ test('KidSorties 6.0 includes functional profile and mobile navigation',()=>{
  assert.ok(html.includes('touchstart')&&html.includes('touchend'),'Missing touch gestures');
  assert.ok(html.includes('formatEventDate'),'Missing event date presentation');
 });
+
+test('la carte a un repli fonctionnel si les cartes externes échouent',()=>{
+ const html=fs.readFileSync('index.html','utf8');
+ for(const fragment of ['function mapFallback(list,message)','function renderMap(list)','mapFallback(list,','cdnjs.cloudflare.com/ajax/libs/leaflet','cdn.jsdelivr.net/npm/leaflet','tile.openstreetmap.org'])assert.ok(html.includes(fragment),'Carte sans '+fragment);
+});
+test('Nature inclut les lieux et sorties de plein air',()=>{
+ const html=fs.readFileSync('index.html','utf8');
+ for(const fragment of ['function filteredNature()','function renderNature(list)','const outdoors=[','...upcoming,...permanent','id="natureChip"'])assert.ok(html.includes(fragment),'Nature sans '+fragment);
+});
+test('le logo et icône PWA portent la nouvelle identité',()=>{
+ const logo=fs.readFileSync('icons/kidsorties-logo.svg','utf8');
+ const icon=fs.readFileSync('icons/kidsorties.svg','utf8');
+ const manifest=JSON.parse(fs.readFileSync('manifest.webmanifest','utf8'));
+ assert.ok(logo.includes('visage souriant'));
+ assert.ok(icon.includes('visage enfant souriant'));
+ assert.ok(manifest.icons.some(i=>i.src.includes('kidsorties.svg?v=3')));
+});
