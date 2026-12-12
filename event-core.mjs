@@ -1,4 +1,5 @@
 import { familyRelevant } from './family-filter.mjs';
+export {isNoelFamilyEvent} from './noel-theme.mjs';
 export const CENTER={lat:48.611,lon:2.305};
 export function distanceKm(e){const lat=Number(e.lat),lon=Number(e.lon);if(e.lat==null||e.lon==null||!Number.isFinite(lat)||!Number.isFinite(lon))return Infinity;const p=Math.PI/180,a=Math.sin((lat-CENTER.lat)*p/2)**2+Math.cos(CENTER.lat*p)*Math.cos(lat*p)*Math.sin((lon-CENTER.lon)*p/2)**2;return 12742*Math.asin(Math.sqrt(a))}
 export function safeUrl(value){try{const u=new URL(value);return u.protocol==='https:'||u.protocol==='http:'?u.href:null}catch{return null}}
