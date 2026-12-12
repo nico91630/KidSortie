@@ -35,7 +35,11 @@ const searches = [
  'Le Plan Ris-Orangis','Saison Culturelle Val d’Yerres Val de Seine',
  'saison culturelle Marcoussis','festival enfance Essonne','Maison de l environnement Essonne',
  'chasses au trésor Essonne','musées jeune public Essonne','médiathèque Arpajon',
- 'musee ateliers enfants Essonne','Ile-de-France Nature'
+ 'musee ateliers enfants Essonne','Ile-de-France Nature',
+ 'Noël Essonne','marché de Noël Essonne','village de Noël Essonne',
+ 'père Noël Essonne','spectacle de Noël jeune public','atelier Noël enfants Essonne',
+ 'illuminations Noël Essonne','patinoire Noël Essonne','parade de Noël Essonne',
+ 'vacances de Noël activités enfants Essonne'
 ];
 let discovered = 0;
 const agendaScores = new Map();
