@@ -8,8 +8,8 @@ import {isNoelFamilyEvent} from './noel-theme.mjs';
 const NOW=Date.now();
 const towns={
  'bretigny sur orge':{name:'Brétigny-sur-Orge',lat:48.611,lon:2.305},
- 'arpajon':{name:'Arpajon',lat:48.589172,lon:2.246237},
- 'la norville':{name:'La Norville',lat:48.583,lon:2.266},
+ 'arpajon':{name:'Arpajon',lat:48.5902,lon:2.2476},
+ 'la norville':{name:'La Norville',lat:48.5853,lon:2.2616},
  'saint germain les arpajon':{name:'Saint-Germain-lès-Arpajon',lat:48.5946,lon:2.2558},
  'saint michel sur orge':{name:'Saint-Michel-sur-Orge',lat:48.63671,lon:2.320303},
  'leuville sur orge':{name:'Leuville-sur-Orge',lat:48.613,lon:2.266},
@@ -17,6 +17,8 @@ const towns={
  'ollainville':{name:'Ollainville',lat:48.590,lon:2.220},
  'egly':{name:'Égly',lat:48.580,lon:2.222},
  'marolles en hurepoix':{name:'Marolles-en-Hurepoix',lat:48.562,lon:2.299},
+ 'longpont sur orge':{name:'Longpont-sur-Orge',lat:48.6425,lon:2.2929},
+ 'fleury merogis':{name:'Fleury-Mérogis',lat:48.6294,lon:2.3638},
  'sainte genevieve des bois':{name:'Sainte-Geneviève-des-Bois',lat:48.636,lon:2.326},
  'saint genevieve des bois':{name:'Sainte-Geneviève-des-Bois',lat:48.636,lon:2.326}
 };
@@ -45,17 +47,17 @@ function parseDate(text){
 }
 function townOf(text){const n=norm(text);const k=townKeys.find(x=>n.includes(x));return k?towns[k]:null}
 const trusted=[
- {title:"Festi'Village de Noël",city:"La Norville",start:"2026-12-12T10:00:00+01:00",end:"2026-12-13T16:30:00+01:00",description:"Jeux pour enfants, ateliers créatifs, spectacles, manège et rencontre avec le Père Noël.",url:"https://www.lanorville91.fr/agenda/festivillage-de-noel/",source:"Ville de La Norville"},
- {title:"Marché de Noël de l'IME André Coudrier",city:"Saint-Germain-lès-Arpajon",start:"2026-12-12T10:00:00+01:00",end:"2026-12-12T17:00:00+01:00",description:"Espaces de jeux, atelier lettre au Père Noël et rencontre avec le Père Noël.",url:"https://lecoudreo.fr/actualites-marche-noel-2026",source:"Le Coudréo"},
- {title:"Marché de Noël d'Arpajon",city:"Arpajon",start:"2026-12-12T11:00:00+01:00",end:"2026-12-13T20:00:00+01:00",dateOnly:true,description:"Animations festives de Noël sur la place du Marché. Vérifier le détail des animations sur la source.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon"},
- {title:"Tapis de lecture au salon Lire et Jouer",city:"Brétigny-sur-Orge",start:"2026-12-12T14:00:00+01:00",end:"2026-12-12T18:00:00+01:00",description:"Albums, comptines et jeux de doigts pour les tout-petits, à la médiathèque Marguerite Duras.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/tapis-de-lecture-au-salon-lire-et-jouer",source:"Médiathèques Cœur d'Essonne"},
- {title:"Patinoire de Noël d'Arpajon",city:"Arpajon",start:"2026-12-16T11:00:00+01:00",end:"2026-12-31T20:00:00+01:00",dateOnly:true,description:"Patinoire synthétique ouverte aux enfants et adultes sur la place du Marché du 16 au 31 décembre.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon"},
- {title:"En attendant Noël : histoires en famille",city:"Saint-Michel-sur-Orge",start:"2026-12-18T18:00:00+01:00",end:"2026-12-18T19:00:00+01:00",description:"Histoires à écouter en famille pour patienter avant Noël, médiathèque Marie Curie.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/en-attendant-noel",source:"Médiathèques Cœur d'Essonne"},
- {title:"Des petits et des histoires",city:"Brétigny-sur-Orge",start:"2026-12-19T10:30:00+01:00",end:"2026-12-19T11:00:00+01:00",description:"Histoires, comptines et jeux de doigts pour les tout-petits à la médiathèque Marguerite Duras.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/des-petits-et-des-histoires-37",source:"Médiathèques Cœur d'Essonne"}
+ {title:"Festi'Village de Noël",city:"La Norville",start:"2026-12-12T10:00:00+01:00",end:"2026-12-13T16:30:00+01:00",dateOnly:true,description:"Jeux pour les enfants, ateliers créatifs, spectacles et rencontre avec le Père Noël. Les 12 et 13 décembre.",url:"https://www.lanorville91.fr/agenda/festivillage-de-noel/",source:"Ville de La Norville"},
+ {title:"Marché de Noël d'Arpajon",city:"Arpajon",start:"2026-12-12T10:00:00+01:00",end:"2026-12-13T18:00:00+01:00",description:"Marché de Noël et animations place du Marché. Samedi 10h-19h, dimanche 10h-18h.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon"},
+ {title:"3 p'tites notes",city:"Brétigny-sur-Orge",start:"2026-12-12T11:00:00+01:00",end:"2026-12-12T11:30:00+01:00",description:"Éveil musical pour les tout-petits à la médiathèque Marguerite Duras.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/3-ptites-notes-12",source:"Médiathèques Cœur d'Essonne"},
+ {title:"Modu'Laz Noël",city:"Longpont-sur-Orge",start:"2026-12-12T14:00:00+01:00",end:"2026-12-12T16:00:00+01:00",description:"Atelier autour de Noël à la médiathèque de Longpont-sur-Orge.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/atelier/modulaz-noel",source:"Médiathèques Cœur d'Essonne"},
+ {title:"Tapis de lecture au salon Lire et Jouer",city:"Brétigny-sur-Orge",start:"2026-12-12T14:00:00+01:00",end:"2026-12-12T18:00:00+01:00",description:"Découverte d'histoires et animations autour de la lecture à la médiathèque Marguerite Duras.",url:"https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/tapis-de-lecture-au-salon-lire-et-jouer",source:"Médiathèques Cœur d'Essonne"},
+ {title:"Théâtre : On a volé Noël !",city:"La Norville",start:"2026-12-16T17:00:00+01:00",end:"2026-12-16T17:00:00+01:00",description:"Spectacle de théâtre sur le thème de Noël à La Norville.",url:"https://www.lanorville91.fr/agenda/theatre-on-a-vole-noel/",source:"Ville de La Norville"},
+ {title:"Patinoire de Noël d'Arpajon",city:"Arpajon",start:"2026-12-16T11:00:00+01:00",end:"2026-12-31T20:00:00+01:00",dateOnly:true,description:"Patinoire du 16 au 31 décembre, place du Marché. Tarif officiel : 3 € pour 20 minutes, patins inclus. Horaires à vérifier.",url:"https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",source:"Ville d'Arpajon",price:3},
 ];
 function wrap(x){
  const t=townOf(x.city);if(!t)return null;
- return {...x,lat:t.lat,lon:t.lon,locationApprox:true,category:/spectacle|marionnette|conte/i.test(x.title)?'Spectacle':/lecture|histoire|atelier|patinoire/i.test(x.title)?'Loisir':'Événement',familyVerified:true,christmas:isNoelFamilyEvent(x),minAge:null,maxAge:null,price:null,image:null}
+ return {...x,lat:t.lat,lon:t.lon,locationApprox:true,category:/spectacle|marionnette|conte/i.test(x.title)?'Spectacle':/lecture|histoire|atelier|patinoire/i.test(x.title)?'Loisir':'Événement',familyVerified:true,christmas:isNoelFamilyEvent(x),minAge:null,maxAge:null,price:x.price??null,image:null}
 }
 const urls=[
  'https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme',
