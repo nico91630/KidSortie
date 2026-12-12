@@ -23,7 +23,7 @@ dialog{background:#1a1e30;border:1px solid #514865;color:var(--text);width:min(5
 <select id="cat" aria-label="Catégorie"><option value="all">🎭 Toutes les activités</option><option value="Spectacle">🎪 Spectacles</option><option value="Loisir">🛝 Loisirs</option><option value="Découverte">🏛️ Découvertes</option><option value="Événement">🎉 Événements</option><option value="Nature">🌳 Nature & forêts</option><option value="Jeux">🛝 Parcs & jeux</option><option value="Animaux">🐐 Animaux & fermes</option><option value="Intérieur">🏠 À l’abri</option><option value="Aventure">🧗 Aventure</option></select>
 <details class="age-group"><summary id="age-label">👧 Tous les âges</summary><div class="age-options"><label><input type="checkbox" name="age-group" value="0">0–2 ans</label><label><input type="checkbox" name="age-group" value="3">3–5 ans</label><label><input type="checkbox" name="age-group" value="6">6–9 ans</label><label><input type="checkbox" name="age-group" value="10">10 ans et +</label></div></details>
 <select id="price" aria-label="Prix"><option value="all">💶 Tous les prix</option><option value="free">Gratuit confirmé</option><option value="10">10 € max</option><option value="20">20 € max</option><option value="30">30 € max</option><option value="40">40 € max</option><option value="50">50 € max</option></select>
-<select id="radius" aria-label="Rayon depuis Brétigny-sur-Orge"><option value="5">📍 5 km</option><option value="10">📍 10 km</option><option value="15">📍 15 km</option><option value="20">📍 20 km</option><option value="30">📍 30 km</option><option value="40" selected>📍 40 km</option></select>
+<select id="radius" aria-label="Rayon depuis Brétigny-sur-Orge"><option value="5">📍 5 km</option><option value="10">📍 10 km</option><option value="15">📍 15 km</option><option value="20" selected>📍 20 km</option><option value="30">📍 30 km</option><option value="40">📍 40 km</option></select>
 <select id="sort" aria-label="Ordre de tri"><option value="date">📅 Ordre chronologique</option><option value="relevance">✨ Sélection automatique</option><option value="distance">📍 Plus proches</option></select>
 </section></details>
 <div class="section-head"><div><h2>Sorties à découvrir</h2><small id="status" role="status">Chargement…</small></div><div class="view-switch"><button id="listView" aria-pressed="true" type="button">▦ Fil</button><button id="mapView" aria-pressed="false" type="button">🗺 Carte</button></div></div>
@@ -165,7 +165,7 @@ document.querySelectorAll('[name="age-group"]').forEach(c=>c.addEventListener('c
 document.querySelectorAll('[data-period]').forEach(c=>c.addEventListener('click',()=>{visibleCount=10;period=c.dataset.period;savePreferences();document.querySelectorAll('[data-period]').forEach(b=>b.classList.toggle('active',b===c));render()}));
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(t=>t.classList.toggle('active',t===b));if(b.dataset.tab==='filters'){$('moreFilters').open=true;$('moreFilters').scrollIntoView({behavior:'smooth',block:'center'});return}if(b.dataset.tab==='favorites'){setFavoritesMode(true);return}setFavoritesMode(false);const target=b.dataset.tab==='weekend'?'weekend':'all';document.querySelector('[data-period="'+target+'"]').click();window.scrollTo({top:0,behavior:'smooth'})}));
 $('detailsDialog').addEventListener('click',e=>{if(e.target===$('detailsDialog'))$('detailsDialog').close()});
-const PREF_KEY='kidsorties-preferences-v4';
+const PREF_KEY='kidsorties-preferences-v5';
 function savePreferences(){try{localStorage.setItem(PREF_KEY,JSON.stringify({radius:$('radius').value,cat:$('cat').value,price:$('price').value,sort:$('sort').value,ages:[...document.querySelectorAll('[name="age-group"]:checked')].map(x=>x.value)}))}catch{}}
 function restorePreferences(){try{const p=JSON.parse(localStorage.getItem(PREF_KEY)||'{}');for(const id of ['radius','cat','price','sort'])if(p[id]&&[...$(id).options].some(o=>o.value===p[id]))$(id).value=p[id];document.querySelectorAll('[name="age-group"]').forEach(x=>x.checked=(p.ages||[]).includes(x.value));const n=document.querySelectorAll('[name="age-group"]:checked').length;$('age-label').textContent=n?'👧 '+n+' âges sélectionnés':'👧 Tous les âges'}catch{}}
 function migrateFavorites(){let changed=false;for(const e of events){if(favorites.has(e.key))continue;for(const d of e.dates||[]){const old=[String(e.title||'').trim().toLocaleLowerCase('fr'),String(e.city||'').trim().toLocaleLowerCase('fr'),String(d.url||'').split('?')[0]].join('|');if(favorites.has(old)){favorites.delete(old);favorites.add(e.key);changed=true}}}if(changed)try{localStorage.setItem(STORAGE,JSON.stringify([...favorites]))}catch{}}
@@ -220,7 +220,7 @@ async function renderMap(list){
  }catch(err){panel.replaceChildren();panel.append(el('div','map-fallback','Carte indisponible sans connexion. Utilisez le fil des sorties.'));console.warn(err)}
 }
 async function loadOutings(){
- const names=['./data/events.json','./data/paris.json','./data/essonne.json','./data/familinparis.json','./data/noel.json'];
+ const names=['./data/events.json','./data/paris.json','./data/essonne.json','./data/familinparis.json','./data/noel.json','./data/local.json'];
  const responses=await Promise.allSettled(names.map(async path=>{
    const response=await fetch(path+'?version=20261102c&ts='+Date.now(),{cache:'no-store'});
    if(!response.ok)throw Error(path+' : HTTP '+response.status);
@@ -238,5 +238,5 @@ async function loadOutings(){
    $('status').after(banner);
  }
 }
-import('./event-core.mjs?v=20261212').then(module=>{eventCore=module;restorePreferences();return loadOutings()}).catch(err=>{$('status').textContent='Erreur de chargement des sorties : '+err.message;console.error(err)});
+import('./event-core.mjs?v=20261212b').then(module=>{eventCore=module;restorePreferences();return loadOutings()}).catch(err=>{$('status').textContent='Erreur de chargement des sorties : '+err.message;console.error(err)});
 </script></body></html>
