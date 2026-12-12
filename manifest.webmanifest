@@ -6,8 +6,8 @@
   "start_url": "/KidSortie/",
   "scope": "/KidSortie/",
   "display": "standalone",
-  "background_color": "#10121d",
-  "theme_color": "#121421",
+  "background_color": "#0e1020",
+  "theme_color": "#14132e",
   "lang": "fr",
   "orientation": "any",
   "icons": [
