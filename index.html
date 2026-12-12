@@ -125,6 +125,11 @@ dialog::backdrop{background:#07091acb;backdrop-filter:blur(6px)}
 @media(min-width:651px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))!important}.event{min-height:245px!important}.event .content{left:84px;right:15px}.event h3{font-size:22px!important}.top-search{max-width:850px;margin:14px auto}.quick{justify-content:center}}
 @media(max-width:650px){main{padding:9px 12px 100px!important}.bar{padding:11px 14px}.brand-logo{width:165px}.brand-version{padding:3px 7px;font-size:11px}.top-search{margin:4px 0 8px}.quick{justify-content:flex-start;gap:7px}.quick .chip{min-width:66px;min-height:70px;padding:7px 9px;font-size:10px;border-radius:13px}.quick .chip-icon{font-size:22px}.section-head h2{font-size:19px}.section-radius{font-size:11px}.event{min-height:196px!important}.event .content{left:74px;right:11px;bottom:13px}.event h3{font-size:18px!important}.event .mini{font-size:11px}.event .date-marker{width:49px!important;height:64px!important;left:12px!important;bottom:12px!important}.event .date-marker strong{font-size:23px!important}.event .kind{top:9px!important;left:9px!important;padding:6px 9px!important}.event .heart{top:8px!important;right:9px!important}.modal-body{padding:18px 19px 28px}.detail-hero{height:215px}.fact{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:380px){.event{min-height:180px!important}.event h3{font-size:16px!important}.event .content{left:68px}.event .date-marker{left:10px!important;width:43px!important;height:57px!important}.quick .chip{min-width:61px}}
+
+.kids-pin{background:transparent!important;border:0!important;filter:drop-shadow(0 3px 4px #0e0920a8)}
+.kids-pin span{display:grid;place-items:center;width:39px;height:39px;font-size:21px;border-radius:20px 20px 20px 5px;transform:rotate(-35deg);background:linear-gradient(140deg,#a767f5,#7041c3);border:2px solid #e6c6ff;box-shadow:0 0 12px #a570ff70}
+.kids-pin span::first-letter{transform:rotate(35deg)}
+#mapPanel:after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:18px;box-shadow:inset 0 0 24px #6d4bb829;z-index:500}
 </style></head>
 <body><header><div class="bar"><a class="brand" href="./" aria-label="KidSorties — Accueil"><img class="brand-logo" src="./icons/kidsorties-logo.svg" alt="KidSorties" width="181" height="44"><span class="brand-version">7.0</span></a><span class="location">📍 Brétigny-sur-Orge · <span id="headerRadius">20</span> km</span><button id="installApp" type="button" hidden>⬇ Installer</button></div></header>
 <main>
@@ -391,14 +396,17 @@ async function renderMap(list){
   const L=await loadLeaflet();if(!mapMode||drawId!==mapDrawId)return;
   if(!map){
    panel.replaceChildren();map=L.map(panel,{scrollWheelZoom:false}).setView([48.611,2.305],10);
-   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
+   L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© OpenStreetMap contributors · © CARTO'}).addTo(map);
    mapLayer=L.layerGroup().addTo(map)
   }
   map.invalidateSize();mapLayer.clearLayers();
   const bounds=[];
   for(const e of list.slice(0,300)){
    const p=[Number(e.lat),Number(e.lon)];if(!Number.isFinite(p[0])||!Number.isFinite(p[1]))continue;
-   bounds.push(p);const marker=L.marker(p),popup=document.createElement('div');
+   bounds.push(p);
+   const icon=String(e.category||'')==='Spectacle'?'🎭':e.christmas?'🎄':/nature|forêt|parc/i.test(e.category||'')?'🌳':/ferme|animaux/i.test(e.title+' '+e.category)?'🐐':'🎨';
+   const markerIcon=L.divIcon({className:'kids-pin',html:'<span>'+icon+'</span>',iconSize:[40,45],iconAnchor:[20,42],popupAnchor:[0,-38]});
+   const marker=L.marker(p,{icon:markerIcon}),popup=document.createElement('div');
    const heading=document.createElement('strong');heading.textContent=e.title;
    const info=document.createElement('p');info.textContent=(e.city||'')+' · '+Math.round(eventCore.distanceKm(e))+' km';
    const open=document.createElement('button');open.textContent='Voir cette sortie';open.type='button';open.addEventListener('click',()=>e.kind==='place'?openPlace(e):openDetail(e,false));
