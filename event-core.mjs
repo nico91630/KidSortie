@@ -22,7 +22,7 @@ export function groupEvents(items,now=Date.now()){
   const dateKey=String(raw.start);
   if(!g.dates.some(d=>d.start===dateKey))g.dates.push({start:raw.start,end:raw.end||raw.start,url:raw.url});
  }
- return [...groups.values()].map(e=>{e.dates.sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));e.sessionCount=e.dates.length;return e}).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));
+ return [...groups.values()].map(e=>{e.dates.sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));e.sessionCount=e.dates.length;const upcoming=e.dates.find(d=>Date.parse(d.end||d.start)>=now);if(upcoming){e.start=upcoming.start;e.end=upcoming.end||upcoming.start;e.url=upcoming.url||e.url}return e}).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));
 }
 export function periodAllowed(start,period,now=new Date()){
  const t=Date.parse(start);if(!Number.isFinite(t))return false;if(period==='all')return true;
@@ -60,10 +60,10 @@ export function filterEvents(events,{q='',category='all',ages=[],price='all',rad
   if(needle&&!normalize([e.title,e.city,e.description].join(' ')).includes(needle))return false;
   if(price!=='all'&&(e.price==null||(price==='free'?Number(e.price)!==0:Number(e.price)>Number(price))))return false;
   if(ages.length&&!(e.minAge==null&&e.maxAge==null)&&!ages.some(age=>Number(age)>=Number(e.minAge??0)&&Number(age)<=Number(e.maxAge??99)))return false;
-  return e.dates?.some(d=>periodAllowed(d.start,period,now))??periodAllowed(e.start,period,now)
+  return (e.dates?.some(d=>Date.parse(d.end||d.start)>=now.getTime()-86400000&&periodAllowed(d.start,period,now)) ?? periodAllowed(e.start,period,now))
  });
  // Classement chronologique du fil : prochaine séance à venir pour chaque événement.
- const nextDate=e=>{const future=(e.dates||[]).map(d=>Date.parse(d.start)).filter(t=>Number.isFinite(t)&&t>=now.getTime()).sort((a,b)=>a-b);return future[0]??Date.parse(e.start)};
+ const nextDate=e=>{const future=(e.dates||[]).map(d=>Date.parse(d.start)).filter(t=>Number.isFinite(t)&&t>=now.getTime()-3600000).sort((a,b)=>a-b);return future[0]??Date.parse(e.start)};
  list.sort((a,b)=>sort==='distance'?distanceKm(a)-distanceKm(b)||nextDate(a)-nextDate(b):sort==='relevance'?relevanceScore(b)-relevanceScore(a)||nextDate(a)-nextDate(b):nextDate(a)-nextDate(b)||distanceKm(a)-distanceKm(b));
  return list;
 }
