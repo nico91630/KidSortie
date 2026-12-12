@@ -1,5 +1,5 @@
-const CACHE='kidsorties-shell-v10';
-const SHELL=['./index.html','./manifest.webmanifest','./icons/kidsorties.svg','./icons/kidsorties-logo.svg','./event-core.mjs','./family-filter.mjs','./noel-theme.mjs'];
+const CACHE='kidsorties-shell-v11';
+const SHELL=['./index.html','./manifest.webmanifest','./icons/kidsorties.svg','./icons/kidsorties-logo.svg','./icons/kidsorties-192.png?v=11','./icons/kidsorties-512.png?v=11','./icons/kidsorties-maskable-512.png?v=11','./manifest.webmanifest?v=11','./event-core.mjs','./family-filter.mjs','./noel-theme.mjs'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)));
  self.skipWaiting();
