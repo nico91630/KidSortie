@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 180" role="img" aria-labelledby="t"><title id="t">KidSorties</title><defs><linearGradient id="k" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffaf3f"/><stop offset=".55" stop-color="#fb3d96"/><stop offset="1" stop-color="#6730ab"/></linearGradient></defs><g transform="translate(10 10)"><path d="M84 14 137 69 84 123 31 69Z" fill="url(#k)"/><path d="m84 14 0 109M31 69h106" stroke="#552079" stroke-width="5" opacity=".8"/><path d="M84 123q-17 30-44 12t-31 18" fill="none" stroke="#ff448e" stroke-width="8" stroke-linecap="round"/><circle cx="152" cy="33" r="7" fill="#ffb83e"/><circle cx="166" cy="49" r="5" fill="#ffb83e"/><circle cx="153" cy="65" r="5" fill="#ffb83e"/></g><text x="185" y="115" font-family="Arial Rounded MT Bold, Nunito, system-ui, sans-serif" font-size="104" font-weight="900" letter-spacing="-5"><tspan fill="#d4b7ff">Kid</tspan><tspan fill="#ff4a9e">Sorties</tspan></text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="tit desc"><title id="tit">KidSorties</title><desc id="desc">Logo KidSorties, visage souriant et typographie violette et rose.</desc>
+<defs><linearGradient id="word" x1="0" x2="1" y1="0" y2=".2"><stop stop-color="#f8f2ff"/><stop offset=".48" stop-color="#bf8cff"/><stop offset="1" stop-color="#f67abb"/></linearGradient><linearGradient id="hair" x1="0" x2="1" y1=".1" y2=".9"><stop stop-color="#ffe15e"/><stop offset="1" stop-color="#ff9d45"/></linearGradient><linearGradient id="skin" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe9c9"/><stop offset="1" stop-color="#ffc89e"/></linearGradient></defs>
+<g transform="translate(9 5)">
+<circle cx="74" cy="80" r="67" fill="#7843b9" opacity=".22"/>
+<path d="M37 33C22 23 14 26 15 38M113 30c15-10 23-5 24 7M22 100l-12 8m120-8 12 9" fill="none" stroke="#f4a0ed" stroke-width="8" stroke-linecap="round"/>
+<path d="M37 41Q22 26 39 15Q56-3 72 16Q101-3 116 25Q127 42 114 54Q103 61 92 50Q64 61 39 52Z" fill="url(#hair)" stroke="#ffb24a" stroke-width="3"/>
+<circle cx="76" cy="84" r="51" fill="url(#skin)"/>
+<path d="M28 66Q32 37 60 41Q74 25 86 43Q111 31 123 67Q124 30 104 21Q84 7 65 21Q30 9 23 48Z" fill="url(#hair)"/>
+<ellipse cx="57" cy="83" rx="4.6" ry="6.8" fill="#332544"/><ellipse cx="93" cy="83" rx="4.6" ry="6.8" fill="#332544"/>
+<ellipse cx="43" cy="97" rx="11" ry="6" fill="#ff92a7" opacity=".8"/><ellipse cx="110" cy="97" rx="11" ry="6" fill="#ff92a7" opacity=".8"/>
+<path d="M61 103Q76 123 93 102" fill="none" stroke="#a34969" stroke-width="5.8" stroke-linecap="round"/>
+<path d="M123 14v-8m19 27 9-5M31 8l-7-7" stroke="#ffda59" stroke-width="6" stroke-linecap="round"/>
+<circle cx="128" cy="52" r="5" fill="#f3a5ff"/><circle cx="19" cy="68" r="5" fill="#ffba59"/>
+</g>
+<text x="171" y="115" font-family="Nunito,Arial Rounded MT Bold,Arial,sans-serif" font-weight="900" font-size="102" letter-spacing="-5" fill="url(#word)">KidSorties</text>
+</svg>
