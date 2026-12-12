@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:58:40.873Z",
+  "updatedAt": "2026-12-12T09:20:47.342Z",
   "source": "Ville de Paris, ODbL",
   "events": [
     {
@@ -1024,41 +1024,6 @@
       "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d0acc1c73916317b5c261bf9814a3bff.jpg"
     },
     {
-      "title": "Spectacle - Une amitié",
-      "start": "2026-12-12T10:30:00+02:00",
-      "end": "2026-12-12T11:15:00+02:00",
-      "city": "Paris",
-      "lat": 48.899422,
-      "lon": 2.33642,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.billetweb.fr/spectacle-une-amitie",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Dans le cadre du festival Les Enfants d'abord, venez (re)découvrir l'histoire d'amitié entre Loulou et Tom.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/09/09/huge-91f20e0fbdbf455bb346ed4c8bdbb8cd.jpg",
-      "aiSummary": "Dans le cadre du festival Les Enfants d'abord à Paris, venez découvrir ou redécouvrir l'histoire touchante de l'amitié entre les personnages de Loulou et Tom. Ce spectacle jeune public offre un beau moment de partage autour de la relation attachante de ces deux héros."
-    },
-    {
-      "title": "Samedi des enfants",
-      "start": "2026-12-12T10:30:00+02:00",
-      "end": "2026-12-12T11:15:00+02:00",
-      "city": "Paris",
-      "lat": 48.875597,
-      "lon": 2.353896,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.paris.fr/evenements/le-samedi-des-enfants-92079",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Des contes, des lectures et des comptines pour les 0- 6 ans",
-      "image": "https://cdn.paris.fr/qfapv4/2022/08/26/huge-126e4187e68a7a08ba162cc78be438c4.png"
-    },
-    {
       "title": "Ateliers chorésigne pour enfants sourd·es (7-12 ans), avec Thumette Léon",
       "start": "2026-12-12T10:30:00+02:00",
       "end": "2026-12-12T12:00:00+02:00",
@@ -1112,24 +1077,6 @@
       "image": "https://cdn.paris.fr/qfapv4/2026/09/18/huge-b251a55eaec9669e87bac83dc9f95fc0.jpg"
     },
     {
-      "title": "Spectacle petite enfance : voyage à la mer",
-      "start": "2026-12-12T10:30:00+02:00",
-      "end": "2026-12-12T11:00:00+02:00",
-      "city": "Paris",
-      "lat": 48.850016,
-      "lon": 2.286431,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.paris.fr/evenements/spectacle-petite-enfance-voyage-a-la-mer-117397",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "La compagnie Lilliput propose un spectacle de marionnettes pour le plus plus grand plaisir des petits. Sur inscription à partir du 12 novembre 2026, pour les 1 ans à 5 ans",
-      "image": "https://cdn.paris.fr/qfapv4/2026/08/05/huge-fc53312189ecce68b13e7531a5ba5bd0.png",
-      "aiSummary": "La compagnie Lilliput invite les tout-petits à découvrir un spectacle de marionnettes sur le thème de la mer. Cette représentation s'adresse aux enfants de 1 an à 5 ans, avec des inscriptions ouvertes à partir du 12 novembre 2026. Une jolie découverte artistique à vivre en famille à Paris."
-    },
-    {
       "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
       "start": "2026-12-12T10:30:00+02:00",
       "end": "2026-12-12T18:30:00+02:00",
@@ -1164,24 +1111,6 @@
       "description": "A l'approche des fêtes de fin d'année, la bibliothèque des Batignolles, la Maison Gacha et Bibata Roamba, conteuse, comédienne et guide-conférencière originaire du Burkina Faso, vous proposent un conte musical à savourer en famille",
       "image": "https://cdn.paris.fr/qfapv4/2026/10/28/huge-11883ab63a128a874fe2c39ca1232548.png",
       "aiSummary": "À la bibliothèque des Batignolles à Paris, plongez dans l'ambiance des fêtes avec un conte musical familial. Guidés par la comédienne et conteuse Bibata Roamba, originaire du Burkina Faso, petits et grands partagent un moment culturel chaleureux et dépaysant, idéal pour patienter avant Noël."
-    },
-    {
-      "title": "Heure du conte mensuelle pour les tout-petits",
-      "start": "2026-12-12T10:30:00+02:00",
-      "end": "2026-12-12T11:00:00+02:00",
-      "city": "Paris",
-      "lat": 48.83825,
-      "lon": 2.319986,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.billetweb.fr/bbg-petits-12",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Il n'y a pas d'âge pour prendre goût aux histoires, aux images et à la lecture. Une fois par mois, nous donnons RDV aux bébés et à leurs parents pour un temps de lecture adapté aux toutes petites oreilles. Ce rendez-vous mensuel prisé des tout-petits a lieu le deuxième samedi de chaque mois, à 10h30.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/11/huge-b3a1e65a651d3178a863aac98eeaae17.jpg",
-      "aiSummary": "Une fois par mois, ce rendez-vous propose aux bébés et à leurs parents un temps de lecture adapté aux tout-petits. Les enfants découvrent ainsi des histoires et des images lors de ce moment privilégié. Cette animation mensuelle, programmée le deuxième samedi du mois à 10h30, permet d'initier les plus jeunes au plaisir de la lecture."
     },
     {
       "title": "Prépare ton calendrier de l'avent éco-responsable",
@@ -1287,7 +1216,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Venez visiter le Village de Noël sur le parvis de l’Hôtel de Ville",
@@ -1304,7 +1234,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -1321,7 +1252,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "L'heure du conte des grands",
@@ -1372,7 +1304,8 @@
       "url": "https://www.le19m.com/fr/agenda/metamorphoses-latelier-fetes",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour clore l’exposition « Métamorphoses, les chapeaux de Maison Michel », la Galerie du 19M convie petits et grands à un week-end créatif et festif, inspiré des célébrations de fin d’année.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-b15fa033c40864f65b1c46ab102254b2.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-b15fa033c40864f65b1c46ab102254b2.jpg",
+      "aiSummary": "Pour clore son exposition, la Galerie du 19M à Paris invite les familles à un week-end créatif et festif inspiré des célébrations de fin d’année. Petits et grands pourront ainsi participer à des ateliers originaux en lien avec l'univers des chapeaux de la Maison Michel, pour un moment artistique partagé."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -1389,7 +1322,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Samedi des tout-petits",
@@ -1441,7 +1375,8 @@
       "url": "https://missionsetrangeres.com/evenement/marche-de-noel-11/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Fort du succès de l’an passé, retrouvez notre traditionnel marché de Noël pendant quatre jours. Soutenez les missions MEP en Thaïlande, en Inde, en Birmanie, en Corée du Sud et à Madagascar, mais aussi des associations œuvrant en Asie et des créateurs, en offrant un cadeau qui a du sens.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-460cef96a976bbf1d087ec0771cf25ec.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-460cef96a976bbf1d087ec0771cf25ec.jpg",
+      "aiSummary": "Venez découvrir ce marché de Noël solidaire à Paris pour faire le plein de cadeaux porteurs de sens. Vous y trouverez des créations originales et des articles proposés par des associations soutenant des missions en Asie et à Madagascar. C'est l'occasion idéale de partager un moment chaleureux en famille tout en contribuant à des actions caritatives internationales."
     },
     {
       "title": "Atelier en famille à la Bourse de Commerce — Pinault Collection",
@@ -1529,7 +1464,8 @@
       "url": "https://maisondesmetallos-billetterie.mapado.com/event/871683-fete-metallos-des-familles-roller-party-ateliers-decoration",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pendant toute une après-midi, la Maison ouvre ses portes aux enfants. Au programme : de nombreux ateliers créatifs afin de préparer ses cadeaux en matériaux de récupération, des jeux en bois, des lectures de contes, un goûter et une roller party dans la grande salle !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-9b8baac05689051af2da10ab33f54e38.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-9b8baac05689051af2da10ab33f54e38.jpg",
+      "aiSummary": "La Maison invite les familles à passer une après-midi festive rythmée par une roller party dans la grande salle et des lectures de contes. Les enfants pourront également participer à des ateliers créatifs pour fabriquer des cadeaux avec des matériaux de récupération, profiter de jeux en bois et partager un goûter. Cette sortie chaleureuse propose une belle variété d'activités ludiques et manuelles adaptées aux plus jeunes."
     },
     {
       "title": "Atelier papier découpé avec Adèle Massard",
@@ -1563,7 +1499,8 @@
       "url": "https://www.leviaducdesarts.com/article/noel-2026-au-viaduc-des-arts",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Le samedi 12 décembre, partez à l’aventure sous les voûtes du Viaduc des arts ! Un grand jeu d’énigmes gratuit invite petits et grands à découvrir les secrets des artisans du Viaduc des arts, lieu emblématique du 12e arrondissement.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-4e605a7d624e278a592357bcd138ab57.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-4e605a7d624e278a592357bcd138ab57.jpg",
+      "aiSummary": "Le samedi 12 décembre, partez en famille à l'aventure sous les voûtes du Viaduc des arts à Paris. Petits et grands participeront à un grand jeu d'énigmes gratuit pour découvrir les secrets des artisans de ce lieu emblématique du 12e arrondissement. Une belle sortie ludique et culturelle pour célébrer les fêtes."
     },
     {
       "title": "Voyage en terre baroque - Masterclass avec Patrick Cohen-Akenine",
@@ -1580,7 +1517,8 @@
       "url": "https://www.paris.fr/evenements/voyage-en-terre-baroque-masterclass-avec-patrick-cohen-akhenine-124554",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Dans cette masterclass ouverte au public, les élèves violonistes découvriront les spécificités du jeu sur instrument baroque, à travers des œuvres de Vivaldi, Bach, Telemann et Corelli.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/09/22/huge-a24e4297ca73c663f98526b0ac74470f.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/09/22/huge-a24e4297ca73c663f98526b0ac74470f.jpg",
+      "aiSummary": "Lors de cette masterclass publique à Paris, les jeunes violonistes exploreront les spécificités du jeu sur instrument baroque en interprétant des œuvres de Vivaldi, Bach, Telemann et Corelli. Les enfants et les familles auront ainsi l'opportunité de découvrir de près le processus d'apprentissage et les techniques musicales de cette grande période artistique."
     },
     {
       "title": "Club lecture jeunesse : Tatoulu",
@@ -1739,7 +1677,8 @@
       "url": "https://www.paris.fr/evenements/contes-de-noel-avec-maya-bergamotte-127868",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Noël approche à la médiathèque Edmond Rostand ! Venez écouter Maya Bergamotte pour des contes enneigés.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-421b510aac214cb101a3ea5ff14f9180.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-421b510aac214cb101a3ea5ff14f9180.jpg",
+      "aiSummary": "À la médiathèque Edmond Rostand à Paris, les enfants profitent d'un moment magique en écoutant Maya Bergamotte conter de belles histoires enneigées. Cette sortie chaleureuse plonge directement les petits dans l'ambiance féerique de Noël grâce à des récits captivants adaptés à la saison."
     },
     {
       "title": "Secours populaire : déposez des cadeaux neufs pour des enfants dans le besoin",
@@ -1826,7 +1765,8 @@
       "url": "https://www.paris.fr/evenements/meli-melo-de-noel-un-projet-de-la-filiere-voix-du-conservatoire-jacques-ibert-128338",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un moment musical placé sous le signe de Noël, de la poésie et du partage, avec les jeunes. Chanteurs de la filière voix du conservatoire Jacques Ibert.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-51b74e7112e74efb543fa0e11dcdcbdd.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-51b74e7112e74efb543fa0e11dcdcbdd.jpg",
+      "aiSummary": "Ce concert de Noël réunit les jeunes chanteurs de la filière voix du Conservatoire Jacques Ibert pour un moment musical placé sous le signe de la poésie et du partage. Les enfants assisteront à une représentation festive et mélodieuse, idéale pour célébrer l'esprit des fêtes en famille grâce aux belles voix de ces jeunes artistes parisiens."
     },
     {
       "title": "Prépare ton calendrier de l'avent éco-responsable",
@@ -2091,7 +2031,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "Heure du conte mensuelle pour les enfants à partir de 4 ans",
@@ -2746,7 +2687,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Venez visiter le Village de Noël sur le parvis de l’Hôtel de Ville",
@@ -2763,7 +2705,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -2780,7 +2723,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Ciné Darons",
@@ -2831,7 +2775,8 @@
       "url": "https://www.le19m.com/fr/agenda/metamorphoses-latelier-fetes",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Pour clore l’exposition « Métamorphoses, les chapeaux de Maison Michel », la Galerie du 19M convie petits et grands à un week-end créatif et festif, inspiré des célébrations de fin d’année.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-b15fa033c40864f65b1c46ab102254b2.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-b15fa033c40864f65b1c46ab102254b2.jpg",
+      "aiSummary": "Pour clore son exposition, la Galerie du 19M à Paris invite les familles à un week-end créatif et festif inspiré des célébrations de fin d’année. Petits et grands pourront ainsi participer à des ateliers originaux en lien avec l'univers des chapeaux de la Maison Michel, pour un moment artistique partagé."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -2848,7 +2793,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Petite Fanfare de Noël + bruitage #2",
@@ -3497,7 +3443,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -3549,7 +3496,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -3566,7 +3514,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Expo de Noël, galerie paul*13",
@@ -3600,7 +3549,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -3688,7 +3638,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "Paris Sportives : Football avec l’association Les Enfants de la Goutte d'Or",
@@ -3970,7 +3921,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
@@ -4040,7 +3992,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -4057,7 +4010,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Expo de Noël, galerie paul*13",
@@ -4091,7 +4045,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -4179,7 +4134,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "Heure du conte à la Bibliothèque Naguib Mahfouz",
@@ -4549,7 +4505,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
@@ -4619,7 +4576,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -4636,7 +4594,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Expo de Noël, galerie paul*13",
@@ -4670,7 +4629,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -5142,7 +5102,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "La calendrier à histoires",
@@ -5493,7 +5454,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
@@ -5581,7 +5543,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -5598,7 +5561,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Expo de Noël, galerie paul*13",
@@ -5632,7 +5596,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -5773,7 +5738,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "La calendrier à histoires",
@@ -6144,7 +6110,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
@@ -6232,7 +6199,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -6249,7 +6217,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Expo de Noël, galerie paul*13",
@@ -6283,7 +6252,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Sport seniors en plein air : Tennis Santé avec La Jeunesse Sportive Européenne Champerret",
@@ -6493,7 +6463,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "Secours populaire : déposez des cadeaux neufs pour des enfants dans le besoin",
@@ -7942,7 +7913,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Venez visiter le Village de Noël sur le parvis de l’Hôtel de Ville",
@@ -7959,7 +7931,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -7976,7 +7949,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Expo de Noël, galerie paul*13",
@@ -8010,7 +7984,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Portraits de famille",
@@ -8534,7 +8509,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "Concert de Noël",
@@ -9095,7 +9071,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Venez visiter le Village de Noël sur le parvis de l’Hôtel de Ville",
@@ -9112,7 +9089,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -9129,7 +9107,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "Expo de Noël, galerie paul*13",
@@ -9163,7 +9142,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -9829,7 +9809,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Michka",
@@ -9898,7 +9879,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -9915,7 +9897,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -9932,7 +9915,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -10160,7 +10144,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "Paris Sportives : Football avec l’association Les Enfants de la Goutte d'Or",
@@ -10544,7 +10529,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Michka",
@@ -10649,7 +10635,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -10666,7 +10653,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -10683,7 +10671,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -10928,7 +10917,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "L’École de Sorcellerie de Paris",
@@ -11314,7 +11304,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Michka",
@@ -11401,7 +11392,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -11418,7 +11410,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -11435,7 +11428,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -11805,7 +11799,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "La Voix de Noël, le spectacle immersif",
@@ -12155,7 +12150,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -12225,7 +12221,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -12242,7 +12239,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -12259,7 +12257,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Marché de Noël de Paris La Défense",
@@ -12453,7 +12452,8 @@
       "url": "https://www.paris.fr/evenements/noel-a-paris-un-spectacle-son-et-lumiere-gratuit-126219",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "À deux pas des grands magasins parisiens, découvrez la façade féérique de Fleurs de Prestige, qui prend vie au rythme de la musique et des illuminations. Une création artisanale originale à admirer au gré de votre promenade, du lundi au samedi, entre 17h et 20h, du 1er au 24 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-d337aacba988f7257243a46516b5a422.jpg",
+      "aiSummary": "Lors de votre balade près des grands magasins parisiens, venez admirer la façade illuminée et musicale de Fleurs de Prestige. Cette création artisanale originale prend vie aux rythmes des lumières et de la musique pour le plus grand plaisir des pass ants, lors d'une sortie festive et poétique à vivre en famille en décembre."
     },
     {
       "title": "Atelier anglais ludique pour les 3-6 ans à Bulles & Billes",
@@ -12681,7 +12681,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -12733,7 +12734,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -12750,7 +12752,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -12767,7 +12770,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Sport seniors en plein air : Tennis Santé avec La Jeunesse Sportive Européenne Champerret",
@@ -13854,7 +13858,8 @@
       "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
+      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Venez visiter le Village de Noël sur le parvis de l’Hôtel de Ville",
@@ -13871,7 +13876,8 @@
       "url": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Du 4 décembre au 3 janvier, venez découvrir le village de Noël avec son sapin géant, ses chalets et ses animations pour toute la famille sur le parvis de l’Hôtel de Ville.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-570c396b33da8eae5c3e1d687487215e.jpg",
+      "aiSummary": "Sur le parvis de l'Hôtel de Ville de Paris, les familles peuvent découvrir un village de Noël féerique. Les enfants y admireront un sapin géant et profiteront de nombreux chalets ainsi que d'animations festives variées. Cette sortie hivernale offre une ambiance magique au cœur de la capitale."
     },
     {
       "title": "Christmas Village on the plaza in front of City Hall",
@@ -13888,7 +13894,8 @@
       "url": "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "From December 4 to January 3, come discover the Christmas village with its giant Christmas tree, chalets, and activities for the whole family on the City Hall plaza.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f8fe55734a857dd5623cde2abaaec532.jpg",
+      "aiSummary": "Du 4 décembre au 3 janvier, le parvis de l'Hôtel de Ville à Paris accueille un village de Noël. Les familles pourront y découvrir un sapin géant, des chalets traditionnels et diverses animations festives proposées pour tout le monde."
     },
     {
       "title": "La patinoire et le marché de Noël du jardin des Tuileries",
@@ -13905,7 +13912,8 @@
       "url": "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
       "source": "Que faire à Paris — Ville de Paris",
       "description": "Au cœur de Paris, le marché de Noël des Tuileries propose chalets traditionnels, délices gourmands, attractions et une petite patinoire synthétique de 250 m² au pied de la Grande Roue.",
-      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg"
+      "image": "https://cdn.paris.fr/qfapv4/2024/12/09/huge-d6d8e6e0694fcbdfa21f83aa1f30501d.jpg",
+      "aiSummary": "Au cœur de Paris, profitez d'un marché de Noël traditionnel jalonné de chalets gourmands, d'attractions et d'une petite patinoire synthétique de 250 m² installée au pied de la Grande Roue. Cette sortie ravira les enfants grâce à son ambiance festive unique et ludique, parfaite pour s'amuser en famille dans un cadre féerique au sein de la capitale."
     },
     {
       "title": "Portraits de famille",
@@ -14065,6 +14073,76 @@
       "description": "Cette année, les fêtes de fin d’année seront placées sous le signe de la solidarité : en partenariat avec le Secours populaire français, la Ville de Paris invite les Parisiennes et les Parisiens à déposer des cadeaux au pied du sapin pour les enfants qui en ont le plus besoin.",
       "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-42454e0c9d186e2b81c6e36810f81229.jpg",
       "aiSummary": "À Paris, la Ville et le Secours populaire invitent les habitants à participer à un élan de solidarité pour les fêtes. Les participants peuvent déposer des cadeaux neufs au pied d'un sapin afin d'offrir des jouets aux enfants qui en ont le plus besoin. Cette initiative permet de sensibiliser les plus jeunes au partage et à l'entraide tout en soutenant une belle cause locale."
+    },
+    {
+      "title": "Activité manuelle autour des contes",
+      "start": "2026-12-26T15:00:00+02:00",
+      "end": "2026-12-26T16:00:00+02:00",
+      "city": "Paris",
+      "lat": 48.8335799685067,
+      "lon": 2.31999278068543,
+      "category": "Spectacle",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": 0,
+      "url": "https://www.paris.fr/evenements/activite-manuelle-autour-des-contes-124353",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Chantal vous propose un moment magique autour des histoires !",
+      "image": "https://cdn.paris.fr/qfapv4/2026/09/18/huge-760aea9260528efca226285b2a1faf1e.jpg"
+    },
+    {
+      "title": "Le spectacle « Fanfare » au Cirque Électrique",
+      "start": "2026-12-26T15:00:00+02:00",
+      "end": "2026-12-26T16:30:00+02:00",
+      "city": "Paris",
+      "lat": 48.8777194,
+      "lon": 2.408857,
+      "category": "Spectacle",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": null,
+      "url": "https://cirqueelectrique.placeminute.com/event/jeune-public-enfants/fanfare-experience-electrique,46918.html?_locale=fr",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "« Fanfare (expérience) électrique » en met plein la vue à l'inégalable Cirque Électrique, du 13 novembre au 30 décembre. Un spectacle à partir de 3 ans !",
+      "image": "https://cdn.paris.fr/qfapv4/2026/06/02/huge-63b38da9ca3a70b559625c6fa99c2716.jpg",
+      "aiSummary": "Au Cirque Électrique de Paris, découvrez « Fanfare », un spectacle visuel et musical proposé du 13 novembre au 30 décembre. Cette expérience immersive et haute en couleur séduira particulièrement les jeunes spectateurs dès 3 ans grâce à une ambiance festive et étonnante qui en met plein la vue."
+    },
+    {
+      "title": "Visite en famille à la Bourse de Commerce — Pinault Collection",
+      "start": "2026-12-26T16:00:00+02:00",
+      "end": "2026-12-26T17:00:00+02:00",
+      "city": "Paris",
+      "lat": 48.8629459863822,
+      "lon": 2.34240003970564,
+      "category": "Spectacle",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": null,
+      "url": "https://billetterie.pinaultcollection.com/selection/timeslotpass?productId=10229577527325&gtmStepTracking=true",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Conçue en lien avec les expositions de la Bourse de Commerce et guidée par un médiateur, la visite propose aux petits et aux grands d’explorer le musée main dans la main.",
+      "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-0a570104d5db0ae1a130039838ea6b4c.jpg",
+      "aiSummary": "Accompagnés d'un médiateur, les petits et les grands explorent ensemble le musée et ses expositions lors d'un parcours adapté. Cette visite guidée interactive permet de partager une découverte culturelle privilégiée en famille au cœur de la Bourse de Commerce."
+    },
+    {
+      "title": "Michka",
+      "start": "2026-12-26T16:00:00+02:00",
+      "end": "2026-12-26T16:45:00+02:00",
+      "city": "Paris",
+      "lat": 48.86153598263,
+      "lon": 2.37471797614111,
+      "category": "Spectacle",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": null,
+      "url": "https://folietheatre.com/spectacles/michka/",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Découvrez le célèbre conte de Noël du Père Castor, joyeusement mis en scène et rythmé de chansons et musiques originales.",
+      "image": "https://cdn.paris.fr/qfapv4/2026/09/17/huge-fd3c5b1da801d2d3f0be9920771c9c2c.jpg"
     }
   ]
 }

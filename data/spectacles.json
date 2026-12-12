@@ -1,0 +1,42 @@
+{
+  "updatedAt": "2026-12-12T09:21:46.786Z",
+  "source": "Billetterie officielle 3 villes",
+  "events": [
+    {
+      "title": "On a volé Noël !",
+      "start": "2026-12-16T17:00:00+01:00",
+      "end": "2026-12-16T17:00:00+01:00",
+      "city": "La Norville",
+      "lat": 48.5853,
+      "lon": 2.2616,
+      "locationApprox": true,
+      "category": "Spectacle",
+      "familyVerified": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Spectacle familial de Noël à la salle Pablo Picasso.",
+      "image": null,
+      "source": "Billetterie officielle 3 villes",
+      "url": "https://billetterie-3villes.mapado.com/en/event/799375-on-a-vole-noel-spectacle-de-noel"
+    },
+    {
+      "title": "L’Enfant et le Cacaoyer",
+      "start": "2027-02-27T11:00:00+01:00",
+      "end": "2027-02-27T11:00:00+01:00",
+      "city": "La Norville",
+      "lat": 48.5853,
+      "lon": 2.2616,
+      "locationApprox": true,
+      "category": "Spectacle",
+      "familyVerified": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Spectacle de théâtre jeune public à la salle Pablo Picasso.",
+      "image": null,
+      "source": "Billetterie officielle 3 villes",
+      "url": "https://billetterie-3villes.mapado.com/"
+    }
+  ]
+}
