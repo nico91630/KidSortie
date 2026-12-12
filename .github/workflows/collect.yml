@@ -11,6 +11,7 @@ on:
       - 'collect-noel.mjs'
       - 'collect-evasion.mjs'
       - 'collect-spectacles.mjs'
+      - 'audit-data.mjs'
       - 'noel-theme.mjs'
       - 'family-filter.mjs'
       - 'summarize.mjs'
@@ -57,6 +58,8 @@ jobs:
       - name: Collecte spectacles jeune public locaux
         run: node collect-spectacles.mjs
         continue-on-error: true
+      - name: Mesurer la couverture locale et la qualité des sources
+        run: node audit-data.mjs
       - name: Créer les résumés IA (si configuré)
         run: node summarize.mjs
         env:
@@ -72,4 +75,5 @@ jobs:
           if [ -f data/noel.json ]; then git add data/noel.json; fi
           if [ -f data/evasion.json ]; then git add data/evasion.json; fi
           if [ -f data/spectacles.json ]; then git add data/spectacles.json; fi
+          if [ -f data/quality.json ]; then git add data/quality.json; fi
           git diff --cached --quiet || (git commit -m 'Actualisation des sorties' && git pull --rebase origin main && git push origin HEAD:main)
