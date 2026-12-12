@@ -1,16 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="tit desc"><title id="tit">KidSorties</title><desc id="desc">Logo KidSorties, visage souriant et typographie violette et rose.</desc>
-<defs><linearGradient id="word" x1="0" x2="1" y1="0" y2=".2"><stop stop-color="#f8f2ff"/><stop offset=".48" stop-color="#bf8cff"/><stop offset="1" stop-color="#f67abb"/></linearGradient><linearGradient id="hair" x1="0" x2="1" y1=".1" y2=".9"><stop stop-color="#ffe15e"/><stop offset="1" stop-color="#ff9d45"/></linearGradient><linearGradient id="skin" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe9c9"/><stop offset="1" stop-color="#ffc89e"/></linearGradient></defs>
-<g transform="translate(9 5)">
-<circle cx="74" cy="80" r="67" fill="#7843b9" opacity=".22"/>
-<path d="M37 33C22 23 14 26 15 38M113 30c15-10 23-5 24 7M22 100l-12 8m120-8 12 9" fill="none" stroke="#f4a0ed" stroke-width="8" stroke-linecap="round"/>
-<path d="M37 41Q22 26 39 15Q56-3 72 16Q101-3 116 25Q127 42 114 54Q103 61 92 50Q64 61 39 52Z" fill="url(#hair)" stroke="#ffb24a" stroke-width="3"/>
-<circle cx="76" cy="84" r="51" fill="url(#skin)"/>
-<path d="M28 66Q32 37 60 41Q74 25 86 43Q111 31 123 67Q124 30 104 21Q84 7 65 21Q30 9 23 48Z" fill="url(#hair)"/>
-<ellipse cx="57" cy="83" rx="4.6" ry="6.8" fill="#332544"/><ellipse cx="93" cy="83" rx="4.6" ry="6.8" fill="#332544"/>
-<ellipse cx="43" cy="97" rx="11" ry="6" fill="#ff92a7" opacity=".8"/><ellipse cx="110" cy="97" rx="11" ry="6" fill="#ff92a7" opacity=".8"/>
-<path d="M61 103Q76 123 93 102" fill="none" stroke="#a34969" stroke-width="5.8" stroke-linecap="round"/>
-<path d="M123 14v-8m19 27 9-5M31 8l-7-7" stroke="#ffda59" stroke-width="6" stroke-linecap="round"/>
-<circle cx="128" cy="52" r="5" fill="#f3a5ff"/><circle cx="19" cy="68" r="5" fill="#ffba59"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="tit desc">
+<title id="tit">KidSorties</title><desc id="desc">Billet jaune souriant devant un chapiteau orange, logotype KidSorties orange et jaune.</desc>
+<defs>
+<linearGradient id="ticket" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#FFE56B"/><stop offset="1" stop-color="#FFB822"/></linearGradient>
+<linearGradient id="tent" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#FF8745"/><stop offset="1" stop-color="#EB4924"/></linearGradient>
+<linearGradient id="letter" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#FFC83D"/><stop offset="1" stop-color="#FF9B1C"/></linearGradient>
+</defs>
+<g transform="translate(6 6)">
+<rect x="3" y="1" width="157" height="157" rx="35" fill="#FFF5DF"/>
+<path d="M24 80 Q34 29 81 22 Q130 33 143 80 Z" fill="url(#tent)"/>
+<path d="M82 23 L64 80 H104 Z" fill="#B82318"/><path d="M24 80 Q33 38 51 35 L64 80 Z" fill="#FFAD34"/><path d="M104 80 L121 41 Q139 61 143 80 Z" fill="#FFAE36"/>
+<path d="M81 17 l5 10 11 2 -8 8 2 11 -10 -5 -10 5 2 -11 -8 -8 11 -2 Z" fill="#FFCD26" stroke="#9D351B" stroke-width="2"/>
+<path d="M32 79 Q49 72 56 85 Q75 65 88 78 Q110 68 123 82 L138 97 Q130 107 141 116 L123 137 Q112 128 103 144 L60 147 Q51 133 38 143 L22 125 Q35 116 25 104 Z" fill="url(#ticket)" stroke="#5B211C" stroke-width="6" stroke-linejoin="round"/>
+<path d="M61 105 q6 -11 14 0 M103 105 q6 -11 14 0" fill="none" stroke="#5B211C" stroke-width="5" stroke-linecap="round"/>
+<path d="M78 117 Q93 136 109 118" fill="none" stroke="#7D2D1C" stroke-width="5" stroke-linecap="round"/>
+<circle cx="53" cy="118" r="7" fill="#FC7661"/><circle cx="126" cy="119" r="7" fill="#FC7661"/>
+<path d="M53 142 q12 -8 18 2 M106 142 q11 -8 17 -1" stroke="#5B211C" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M139 55 l12 -16 M148 70 l14 -7" fill="none" stroke="#FFA51D" stroke-width="7" stroke-linecap="round"/>
 </g>
-<text x="171" y="115" font-family="Nunito,Arial Rounded MT Bold,Arial,sans-serif" font-weight="900" font-size="102" letter-spacing="-5" fill="url(#word)">KidSorties</text>
+<text x="180" y="115" font-family="Nunito,Arial Rounded MT Bold,Arial,sans-serif" font-size="99" font-weight="900" letter-spacing="-5"><tspan fill="#FFF4E4">Kid</tspan><tspan fill="url(#letter)">Sorties</tspan></text>
+<path d="M249 139 Q487 161 686 136" fill="none" stroke="#FFB829" stroke-width="8" stroke-linecap="round"/>
 </svg>
