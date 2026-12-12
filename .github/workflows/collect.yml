@@ -9,6 +9,7 @@ on:
       - 'collect-familinparis.mjs'
       - 'collect-local.mjs'
       - 'collect-noel.mjs'
+      - 'collect-evasion.mjs'
       - 'noel-theme.mjs'
       - 'family-filter.mjs'
       - 'summarize.mjs'
@@ -49,6 +50,9 @@ jobs:
       - name: Collecte thématique Noël
         run: node collect-noel.mjs
         continue-on-error: true
+      - name: Collecte agenda Évasion FM
+        run: node collect-evasion.mjs
+        continue-on-error: true
       - name: Créer les résumés IA (si configuré)
         run: node summarize.mjs
         env:
@@ -62,4 +66,5 @@ jobs:
           if [ -f data/familinparis.json ]; then git add data/familinparis.json; fi
           if [ -f data/local.json ]; then git add data/local.json; fi
           if [ -f data/noel.json ]; then git add data/noel.json; fi
+          if [ -f data/evasion.json ]; then git add data/evasion.json; fi
           git diff --cached --quiet || (git commit -m 'Actualisation des sorties' && git pull --rebase origin main && git push origin HEAD:main)
