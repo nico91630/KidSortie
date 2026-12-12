@@ -20,9 +20,9 @@ export function groupEvents(items,now=Date.now()){
   if(g.maxAge==null&&raw.maxAge!=null)g.maxAge=raw.maxAge;
   if(Date.parse(raw.start)<Date.parse(g.start)){g.start=raw.start;g.end=raw.end||raw.start;g.url=raw.url}
   const dateKey=String(raw.start);
-  if(!g.dates.some(d=>d.start===dateKey))g.dates.push({start:raw.start,end:raw.end||raw.start,url:raw.url});
+  if(!g.dates.some(d=>d.start===dateKey))g.dates.push({start:raw.start,end:raw.end||raw.start,url:raw.url,dateOnly:Boolean(raw.dateOnly)});
  }
- return [...groups.values()].map(e=>{e.dates.sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));e.sessionCount=e.dates.length;const upcoming=e.dates.find(d=>Date.parse(d.end||d.start)>=now);if(upcoming){e.start=upcoming.start;e.end=upcoming.end||upcoming.start;e.url=upcoming.url||e.url}return e}).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));
+ return [...groups.values()].map(e=>{e.dates.sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));e.sessionCount=e.dates.length;const upcoming=e.dates.find(d=>Date.parse(d.end||d.start)>=now);if(upcoming){e.start=upcoming.start;e.end=upcoming.end||upcoming.start;e.url=upcoming.url||e.url;e.dateOnly=Boolean(upcoming.dateOnly)}return e}).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));
 }
 export function periodAllowed(start,period,now=new Date()){
  const t=Date.parse(start);if(!Number.isFinite(t))return false;if(period==='all')return true;
