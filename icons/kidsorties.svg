@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="KidSorties">
-<defs><radialGradient id="bg"><stop stop-color="#471079"/><stop offset="1" stop-color="#28004e"/></radialGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7fc3"/><stop offset="1" stop-color="#e01f82"/></linearGradient><linearGradient id="orange" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffce49"/><stop offset="1" stop-color="#ff8a13"/></linearGradient><linearGradient id="violet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c252ff"/><stop offset="1" stop-color="#6b11e4"/></linearGradient></defs>
-<rect width="512" height="512" rx="116" fill="url(#bg)"/>
-<path d="m151 111 60-61-10 50 39 16-39 15 10 49z" fill="#edd7ff" transform="translate(-70 -17) scale(.60)"/>
-<path d="m438 211 34-9-25 32 12 31-32-17-28 24 10-34-23-22 34 2z" fill="#d7b0ff" transform="translate(-21 1) scale(.95)"/>
-<path d="M118 192 297 62 262 194Z" fill="url(#pink)"/>
-<path d="M297 62 393 227 262 194Z" fill="url(#orange)"/>
-<path d="M118 192 177 341 262 194Z" fill="#ff883f"/>
-<path d="M262 194 393 227 177 341Z" fill="url(#violet)"/>
-<path d="M177 341 C130 409 208 465 304 382" fill="none" stroke="#faf3ff" stroke-width="17" stroke-linecap="round"/>
-<path d="M148 346 C118 314 111 314 110 348 C92 378 124 388 148 366 C170 395 206 383 189 357 C176 333 163 333 148 346Z" fill="url(#pink)"/>
-<path d="M155 430 C120 415 104 428 120 450 C106 473 142 474 155 456 C177 479 196 457 183 438 C174 426 162 425 155 430Z" fill="url(#orange)"/>
-<path d="M324 347q-5-22 4-25 9-1 6 23m26 14 16-19m-9 46 19-3" fill="none" stroke="#ffd73f" stroke-linecap="round" stroke-width="13"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="tit"><title id="tit">KidSorties — visage enfant souriant</title>
+<defs><radialGradient id="bg"><stop stop-color="#63358b"/><stop offset="1" stop-color="#20152f"/></radialGradient><linearGradient id="hair" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe15e"/><stop offset="1" stop-color="#ff9d45"/></linearGradient><linearGradient id="skin" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#ffefdb"/><stop offset="1" stop-color="#ffc89e"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<circle cx="256" cy="260" r="189" fill="#8450b7" opacity=".37"/>
+<path d="M121 135q-53-36-54 15M396 132q47-36 56 13M82 325l-35 22m388-21 29 24" fill="none" stroke="#f4a0ed" stroke-width="16" stroke-linecap="round"/>
+<path d="M149 163Q106 116 159 88Q213 48 256 99Q352 42 396 119Q428 170 388 204Q345 215 318 190Q233 227 144 202Z" fill="url(#hair)" stroke="#ffb24a" stroke-width="9"/>
+<circle cx="256" cy="272" r="150" fill="url(#skin)"/>
+<path d="M116 225Q131 139 211 157Q253 102 303 162Q360 136 396 224Q391 119 341 95Q272 50 217 98Q137 72 117 163Z" fill="url(#hair)"/>
+<ellipse cx="198" cy="269" rx="13" ry="20" fill="#332544"/><ellipse cx="313" cy="269" rx="13" ry="20" fill="#332544"/>
+<ellipse cx="161" cy="319" rx="31" ry="16" fill="#ff92a7" opacity=".8"/><ellipse cx="350" cy="319" rx="31" ry="16" fill="#ff92a7" opacity=".8"/>
+<path d="M213 328Q256 389 305 329" fill="none" stroke="#a34969" stroke-width="17" stroke-linecap="round"/>
+<path d="M401 64l14-30m26 82 24-12M92 80 66 59" stroke="#ffda59" stroke-width="18" stroke-linecap="round"/>
+<circle cx="433" cy="215" r="12" fill="#f3a5ff"/><circle cx="94" cy="246" r="11" fill="#ffba59"/>
 </svg>
