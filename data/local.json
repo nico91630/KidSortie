@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:46:27.405Z",
+  "updatedAt": "2026-12-13T04:39:37.587Z",
   "source": "Agendas locaux et événements vérifiés",
   "events": [
     {
@@ -38,44 +38,6 @@
       "christmas": true,
       "minAge": null,
       "maxAge": null,
-      "price": null,
-      "image": null
-    },
-    {
-      "title": "Modu'Laz Noël",
-      "city": "Longpont-sur-Orge",
-      "start": "2026-12-12T14:00:00+01:00",
-      "end": "2026-12-12T16:00:00+01:00",
-      "description": "Atelier pour fabriquer une décoration de Noël à la découpeuse laser, dès 8 ans. Entrée libre.",
-      "url": "https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/atelier/modulaz-noel",
-      "source": "Médiathèques Cœur d'Essonne",
-      "minAge": 8,
-      "lat": 48.6425,
-      "lon": 2.2929,
-      "locationApprox": true,
-      "category": "Événement",
-      "familyVerified": true,
-      "christmas": true,
-      "maxAge": null,
-      "price": null,
-      "image": null
-    },
-    {
-      "title": "Tapis de lecture au salon Lire et Jouer",
-      "city": "Brétigny-sur-Orge",
-      "start": "2026-12-12T14:00:00+01:00",
-      "end": "2026-12-12T18:00:00+01:00",
-      "description": "Lecture, albums, comptines et jeux de doigts pour les enfants de 0 à 5 ans. Entrée libre.",
-      "url": "https://mediatheques.coeuressonne.fr/agenda/agenda-et-programme/lecture/tapis-de-lecture-au-salon-lire-et-jouer",
-      "source": "Médiathèques Cœur d'Essonne",
-      "minAge": 0,
-      "maxAge": 5,
-      "lat": 48.611,
-      "lon": 2.305,
-      "locationApprox": true,
-      "category": "Loisir",
-      "familyVerified": true,
-      "christmas": false,
       "price": null,
       "image": null
     },
