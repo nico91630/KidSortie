@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-13T04:39:58.046Z",
+  "updatedAt": "2026-12-13T21:55:28.521Z",
   "sources": [
     {
       "name": "events",
-      "read": 24,
-      "valid": 23,
+      "read": 46,
+      "valid": 45,
       "near10": 0,
-      "near20": 1,
-      "updatedAt": "2026-12-13T04:38:59.489Z"
+      "near20": 0,
+      "updatedAt": "2026-12-13T21:54:22.185Z"
     },
     {
       "name": "paris",
       "read": 800,
-      "valid": 329,
+      "valid": 327,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-13T04:39:07.821Z"
+      "updatedAt": "2026-12-13T21:54:32.396Z"
     },
     {
       "name": "essonne",
@@ -23,7 +23,7 @@
       "valid": 4,
       "near10": 1,
       "near20": 2,
-      "updatedAt": "2026-12-13T04:39:28.195Z"
+      "updatedAt": "2026-12-13T21:54:53.945Z"
     },
     {
       "name": "familinparis",
@@ -31,23 +31,23 @@
       "valid": 0,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-13T04:39:35.630Z"
+      "updatedAt": "2026-12-13T21:55:02.403Z"
     },
     {
       "name": "noel",
-      "read": 59,
-      "valid": 10,
+      "read": 47,
+      "valid": 9,
       "near10": 5,
-      "near20": 10,
-      "updatedAt": "2026-12-13T04:39:51.894Z"
+      "near20": 9,
+      "updatedAt": "2026-12-13T21:55:20.438Z"
     },
     {
       "name": "local",
-      "read": 4,
-      "valid": 4,
-      "near10": 4,
-      "near20": 4,
-      "updatedAt": "2026-12-13T04:39:37.587Z"
+      "read": 2,
+      "valid": 2,
+      "near10": 2,
+      "near20": 2,
+      "updatedAt": "2026-12-13T21:55:05.076Z"
     },
     {
       "name": "evasion",
@@ -63,15 +63,15 @@
       "valid": 2,
       "near10": 2,
       "near20": 2,
-      "updatedAt": "2026-12-13T04:39:57.963Z"
+      "updatedAt": "2026-12-13T21:55:28.397Z"
     }
   ],
   "summary": {
-    "validEvents": 350,
-    "near10": 12,
-    "near20": 18,
-    "between20And40": 332,
-    "near20Christmas": 16,
-    "near20Shows": 4
+    "validEvents": 352,
+    "near10": 10,
+    "near20": 14,
+    "between20And40": 338,
+    "near20Christmas": 12,
+    "near20Shows": 3
   }
 }
