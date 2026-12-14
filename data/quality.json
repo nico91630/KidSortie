@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:55:28.521Z",
+  "updatedAt": "2026-12-14T14:28:33.990Z",
   "sources": [
     {
       "name": "events",
@@ -7,7 +7,7 @@
       "valid": 45,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-13T21:54:22.185Z"
+      "updatedAt": "2026-12-14T14:27:30.057Z"
     },
     {
       "name": "paris",
@@ -15,7 +15,7 @@
       "valid": 327,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-13T21:54:32.396Z"
+      "updatedAt": "2026-12-14T14:27:39.352Z"
     },
     {
       "name": "essonne",
@@ -23,7 +23,7 @@
       "valid": 4,
       "near10": 1,
       "near20": 2,
-      "updatedAt": "2026-12-13T21:54:53.945Z"
+      "updatedAt": "2026-12-14T14:28:03.050Z"
     },
     {
       "name": "familinparis",
@@ -31,15 +31,15 @@
       "valid": 0,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-13T21:55:02.403Z"
+      "updatedAt": "2026-12-14T14:28:11.177Z"
     },
     {
       "name": "noel",
-      "read": 47,
+      "read": 27,
       "valid": 9,
       "near10": 5,
       "near20": 9,
-      "updatedAt": "2026-12-13T21:55:20.438Z"
+      "updatedAt": "2026-12-14T14:28:27.338Z"
     },
     {
       "name": "local",
@@ -47,7 +47,7 @@
       "valid": 2,
       "near10": 2,
       "near20": 2,
-      "updatedAt": "2026-12-13T21:55:05.076Z"
+      "updatedAt": "2026-12-14T14:28:13.423Z"
     },
     {
       "name": "evasion",
@@ -63,7 +63,7 @@
       "valid": 2,
       "near10": 2,
       "near20": 2,
-      "updatedAt": "2026-12-13T21:55:28.397Z"
+      "updatedAt": "2026-12-14T14:28:33.897Z"
     }
   ],
   "summary": {
