@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:42:07.828Z",
+  "updatedAt": "2026-12-16T21:13:25.143Z",
   "source": "Agendas locaux et événements vérifiés",
   "events": [
     {
@@ -20,25 +20,6 @@
       "christmas": true,
       "minAge": null,
       "maxAge": null,
-      "image": null
-    },
-    {
-      "title": "Théâtre : On a volé Noël !",
-      "city": "La Norville",
-      "start": "2026-12-16T17:00:00+01:00",
-      "end": "2026-12-16T18:00:00+01:00",
-      "description": "Un spectacle féerique pour enfants à la salle Pablo Picasso : magie, rires et poésie.",
-      "url": "https://www.lanorville91.fr/agenda/theatre-on-a-vole-noel/",
-      "source": "Ville de La Norville",
-      "lat": 48.5853,
-      "lon": 2.2616,
-      "locationApprox": true,
-      "category": "Spectacle",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
       "image": null
     }
   ]
