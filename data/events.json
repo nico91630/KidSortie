@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-17T13:24:50.098Z",
+  "updatedAt": "2026-12-17T22:14:13.722Z",
   "events": [
-    {
-      "title": "Le Palais des enfants",
-      "start": "2026-12-17T09:30:00+01:00",
-      "end": "2026-12-17T17:00:00+01:00",
-      "city": "Paris",
-      "lat": 48.866996,
-      "lon": 2.311552,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": 2,
-      "maxAge": 10,
-      "price": null,
-      "description": "Le Palais de la découverte et le Grand Palais Rmn s'associent pour vous présenter le Palais des enfants un nouvel espace conçu pour les enfants de 2 à 10 ans accompagnés, en famille ou en groupe. Entre scénographie immersive, manipulations, dispositifs scientifiques et œuvres d’art, cette offre inédite développe le regard des plus jeunes sur le monde, en fai\u0002sant appel à la curiosité comme à la sensibilité et en aigui\u0002sant l’esprit scientifique ainsi que l’émotion esthétique.  \nLe jeune public y trouve de quoi s’amuser, déployer son imaginaire et s’inspirer pour inventer l’avenir.  \nLes expositions du Palais des enfants valorisent la posture du curieux, qui est le dénominateur commun entre les artistes, les scientifiques et les enfants. Elles ont à cœur d’offrir aux plus jeunes une expérience nouvelle mêlant culture artistique et culture scientifique, faisant tomber les barrières entre arts et sciences.  \nDes médiations scientifiques et artistiques sont réguliè\u0002rement proposées par les équipes du Palais de la décou\u0002verte et de GrandPalaisRmn.",
-      "image": null,
-      "source": "OpenAgenda · agenda 78042370",
-      "url": "https://openagenda.com/palais-de-la-decouverte/events/64600223_le-palais-des-enfants",
-      "aiSummary": "Le Palais des enfants à Paris propose aux familles un espace inédit mêlant culture artistique et scientifique. Les enfants de 2 à 10 ans y découvrent des expositions immersives, des manipulations et des œuvres d'art grâce à des dispositifs adaptés. Cette sortie originale éveille leur curiosité, stimule leur esprit scientifique et développe leur sensibilité artistique à travers des parcours interactifs."
-    },
-    {
-      "title": "LE MIRACLE DE LA GRATITUDE",
-      "start": "2026-12-17T20:00:00+01:00",
-      "end": "2026-12-17T21:00:00+01:00",
-      "city": "Paris",
-      "lat": 48.865263,
-      "lon": 2.299851,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "pour vivre avec plus de joie, de paix et de confiance NOUVEAUTÉ POUR L'AVENT 2026 !  \nPREMIÈRE RENCONTRE JEUDI 19 NOVEMBRE !  \nLe parcours Gratitude aura lieu lors de 5 rencontres  \n(le jeudi soir de 20h à 21h), je vous invite à m’envoyer un message pour que je puisse vous inscrire !  \nC’est un parcours très complet, avec des enseignements, des échanges et des exercices concrets à faire chez soi, pour apprendre à reconnaître les dons que Dieu nous fait chaque jour, et à lui en rendre grâce.  \nLa gratitude fait du bien au moral et à toutes nos relations, en famille et au travail, et à notre relation avec Dieu !!  \nVenez vous laisser transformer en ce temps de l’avent ! ✨ pour vivre avec plus de joie, de paix et de confiance ! 🙏🏻😊  \nDans la crypte de l'église Saint Pierre de Chaillot",
-      "image": null,
-      "source": "OpenAgenda · agenda 87990960",
-      "url": "https://openagenda.com/saint-pierre-de-chaillot/events/69778926_le-miracle-de-la-gratitude-3669790",
-      "aiSummary": "Dans la crypte de l'église Saint-Pierre de Chaillot à Paris, ce parcours spirituel pour l'Avent propose des enseignements, des échanges et des exercices concrets pour apprendre à cultiver la gratitude au quotidien. Cette nouveauté offre un temps de réflexion et de partage pour cultiver la joie, la paix et la confiance en famille."
-    },
     {
       "title": "Le Palais des enfants",
       "start": "2026-12-18T09:30:00+01:00",
@@ -756,24 +720,6 @@
       "source": "OpenAgenda · agenda 78042370",
       "url": "https://openagenda.com/palais-de-la-decouverte/events/64600223_le-palais-des-enfants",
       "aiSummary": "Le Palais des enfants à Paris propose aux familles un espace inédit mêlant culture artistique et scientifique. Les enfants de 2 à 10 ans y découvrent des expositions immersives, des manipulations et des œuvres d'art grâce à des dispositifs adaptés. Cette sortie originale éveille leur curiosité, stimule leur esprit scientifique et développe leur sensibilité artistique à travers des parcours interactifs."
-    },
-    {
-      "title": "Chanter avec son enfant de 3 à 6 ans",
-      "start": "2027-01-23T10:30:00+01:00",
-      "end": "2027-01-23T12:00:00+01:00",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.824476,
-      "lon": 2.274063,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": 3,
-      "maxAge": 99,
-      "price": null,
-      "description": "Un atelier ludique ouvert aux parents, père et mère, accompagnés de leur enfant âgé de 3 à 6 ans, animé par Marie-Anne Sévin, sur inscription. Dans le cadre de son cycle d'ateliers **L’accueil du bébé et du jeune enfant**, l'Espace Parent-Enfant vous accueille à l'Espace Andrée Chedid pour un atelier :\n\n### Chanter avec son enfant, animé par Marie-Anne Sévin, samedi 23 janvier 2027 de 10h30 à 12h\n\nOffrez-vous le bonheur de juste chanter... en famille avec votre enfant âgé de 3 à 6 ans !\n\nLors de ces ateliers ludiques, vous serez amenés à explorer les sons, les rythmes, les chants et à découvrir votre musicien intérieur avec votre enfant.\n\nPartager l’harmonie musicale le temps d’un atelier, c’est aussi rapporter un peu d’harmonie à la maison. Pendant 1h30, vous travaillerez sur le corps, la voix, le mouvement, vous jouerez et créerez des orchestres éphémères, partagerez les chants sans recherche de performance, simplement dans le plaisir de la musique ; ne dit-on pas : jouer de la musique ?\n\nCet atelier animé par [Marie-Anne Sévin](https://marieannesevinee.wordpress.com/), musicienne en animation relationnelle, s’adresse aux enfants de 3 à 6 ans accompagnés par au moins un parent.\n\nInscription par téléphone au 01 41 23 92 20 ou par mail [espaceparent-enfant@clavim.asso.fr](mailto:espaceparent-enfant@clavim.asso.fr)",
-      "image": null,
-      "source": "OpenAgenda · agenda 65333215",
-      "url": "https://openagenda.com/espaceparentenfant/events/17523232_chanter-avec-son-enfant-de-3-a-6-ans-8617038",
-      "aiSummary": "À Issy-les-Moulineaux, cet atelier ludique invite les parents et leurs enfants de 3 à 6 ans à explorer ensemble les sons, les rythmes et le mouvement. Animé par Marie-Anne Sévin, ce moment de partage musical permet de créer des orchestres éphémères et de chanter en famille pour le simple plaisir de la musique, sans esprit de performance."
     },
     {
       "title": "Le Palais des enfants",
@@ -1512,24 +1458,6 @@
       "source": "OpenAgenda · agenda 78042370",
       "url": "https://openagenda.com/palais-de-la-decouverte/events/64600223_le-palais-des-enfants",
       "aiSummary": "Le Palais des enfants à Paris propose aux familles un espace inédit mêlant culture artistique et scientifique. Les enfants de 2 à 10 ans y découvrent des expositions immersives, des manipulations et des œuvres d'art grâce à des dispositifs adaptés. Cette sortie originale éveille leur curiosité, stimule leur esprit scientifique et développe leur sensibilité artistique à travers des parcours interactifs."
-    },
-    {
-      "title": "Chanter avec son enfant de 3 à 6 ans",
-      "start": "2027-03-06T10:30:00+01:00",
-      "end": "2027-03-06T12:00:00+01:00",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.824476,
-      "lon": 2.274063,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": 3,
-      "maxAge": 99,
-      "price": null,
-      "description": "Un atelier ludique ouvert aux parents, père et mère, accompagnés de leur enfant âgé de 3 à 6 ans, animé par Marie-Anne Sévin, sur inscription. Dans le cadre de son cycle d'ateliers **L’accueil du bébé et du jeune enfant**, l'Espace Parent-Enfant vous accueille à l'Espace Andrée Chedid pour un atelier :\n\n### Chanter avec son enfant, animé par Marie-Anne Sévin, samedi 6 mars 2027 de 10h30 à 12h\n\nOffrez-vous le bonheur de juste chanter... en famille avec votre enfant âgé de 3 à 6 ans !\n\nLors de ces ateliers ludiques, vous serez amenés à explorer les sons, les rythmes, les chants et à découvrir votre musicien intérieur avec votre enfant.\n\nPartager l’harmonie musicale le temps d’un atelier, c’est aussi rapporter un peu d’harmonie à la maison. Pendant 1h30, vous travaillerez sur le corps, la voix, le mouvement, vous jouerez et créerez des orchestres éphémères, partagerez les chants sans recherche de performance, simplement dans le plaisir de la musique ; ne dit-on pas : jouer de la musique ?\n\nCet atelier animé par [Marie-Anne Sévin](https://marieannesevinee.wordpress.com/), musicienne en animation relationnelle, s’adresse aux enfants de 3 à 6 ans accompagnés par au moins un parent.\n\nInscription par téléphone au 01 41 23 92 20 ou par mail [espaceparent-enfant@clavim.asso.fr](mailto:espaceparent-enfant@clavim.asso.fr)",
-      "image": null,
-      "source": "OpenAgenda · agenda 65333215",
-      "url": "https://openagenda.com/espaceparentenfant/events/83023440_chanter-avec-son-enfant-de-3-a-6-ans-9636175",
-      "aiSummary": "À Issy-les-Moulineaux, cet atelier ludique invite les parents et leurs enfants à explorer ensemble les sons, les rythmes et les chants à travers le corps, la voix et le mouvement. Animé par Marie-Anne Sévin à l'Espace Andrée Chedid, ce moment partagé permet de créer des orchestres éphémères et de jouer de la musique en famille, simplement pour le plaisir et sans recherche de performance."
     },
     {
       "title": "Le Palais des enfants",
