@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:04:15.761Z",
+  "updatedAt": "2026-12-17T13:24:59.999Z",
   "source": "Ville de Paris, ODbL",
   "events": [
     {
@@ -37,24 +37,6 @@
       "description": "Le Palais des enfants invite, pour sa première exposition, la transparence ! Un parcours ludique et sensoriel à vivre en famille, où œuvres artistiques et expériences scientifiques jouent avec la lumière pour éveiller la curiosité et l’émerveillement des plus jeunes.",
       "image": "https://cdn.paris.fr/qfapv4/2025/09/04/huge-bd751aff7a5144010d0787fc301320d2.jpg",
       "aiSummary": "Le Palais des enfants à Paris propose sa toute première exposition dédiée à la transparence. Les familles découvrent un parcours ludique et sensoriel mêlant œuvres artistiques et expériences scientifiques autour de la lumière. Cette sortie originale éveille la curiosité et l'émerveillement des plus jeunes à travers une approche interactive et visuelle."
-    },
-    {
-      "title": "Bienvenue à la Cité des bébés",
-      "start": "2026-12-17T09:30:00+02:00",
-      "end": "2026-12-17T12:00:00+02:00",
-      "city": "Paris",
-      "lat": 48.89568,
-      "lon": 2.387654,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": null,
-      "url": "https://billetterie.cite-sciences.fr/activites.html?tx_site_offerbooking%5Boffer%5D=396&cHash=468734c2d5b11d6a225a1dc7ddff4605",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "La Cité des bébés accueille les tout-petits et leurs accompagnateurs dans un espace chaleureux et coloré, conçu sans plastique ni écran. Dans ce lieu unique en son genre, les bébés ouvrent grand les yeux sur leur environnement et l'explorent à leur guise.",
-      "image": "https://cdn.paris.fr/qfapv4/2026/09/25/huge-feec5e80e7c9e724c226fefdd44b4f62.jpg",
-      "aiSummary": "Les tout-petits et leurs accompagnateurs découvrent un espace chaleureux, coloré, sans plastique ni écran. Dans ce lieu unique, les enfants ouvrent grand les yeux et explorent leur environnement à leur guise, favorisant ainsi leur éveil en toute liberté."
     },
     {
       "title": "Village de Noël de Vincennes",
@@ -197,24 +179,6 @@
       "description": "Un marché de Noël artistique à Batignolles : des cadeaux qui ont une histoire. Cette année, pour Noël, venez dénicher des cadeaux originaux chez Feuille Blanche, Café Noir, à Paris 17 !",
       "image": "https://cdn.paris.fr/qfapv4/2026/10/27/huge-18deea283bbe0e7781c960f56db336bc.jpeg",
       "aiSummary": "Ce marché de Noël artistique dans le quartier des Batignolles à Paris invite les familles à dénicher des cadeaux originaux et uniques. Cette sortie est l'occasion idéale pour découvrir des créations porteuses d'histoires et changer des cadeaux traditionnels tout en profitant d'une ambiance chaleureuse."
-    },
-    {
-      "title": "en compagnie d'Eos",
-      "start": "2026-12-17T10:30:00+02:00",
-      "end": "2026-12-17T11:00:00+02:00",
-      "city": "Paris",
-      "lat": 48.8597640063892,
-      "lon": 2.35308596042594,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": null,
-      "url": "https://essaion-theatre.com/spectacle/le-traineau-du-pere-noel/",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Un conte de Noël pour rêver encore et encore pour les enfants de 1 à 6 ans \" Quand j’aurai 1 an, je conduirai le traîneau du Père Noël ! \" dit Clémentine la petite vache. Mais lorsque le grand jour arrive, les rennes de Noël ne sont pas du tout d’accord !… Un spectacle de Noël rempli de bonne humeur, de magie et de cha",
-      "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-7a4cd002237b0bb7129ed7948fdc4232.jpg",
-      "aiSummary": "Ce conte de Noël met en scène Clémentine, une petite vache qui rêve de conduire le traîneau du Père Noël face à des rennes mécontents. Les jeunes spectateurs découvrent une histoire pleine de magie et de bonne humeur. Ce spectacle chaleureux est idéal pour faire rêver les tout-petits pendant les fêtes."
     },
     {
       "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
@@ -1425,6 +1389,23 @@
       "image": "https://cdn.paris.fr/qfapv4/2026/11/18/huge-19126da3837fef4e188801d46071d80c.jpg"
     },
     {
+      "title": "Escape Game",
+      "start": "2026-12-18T19:30:00+02:00",
+      "end": "2026-12-18T21:00:00+02:00",
+      "city": "Paris",
+      "lat": 48.8262840028975,
+      "lon": 2.3267080273138,
+      "category": "Loisir",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": null,
+      "url": "https://www.laressourceriecreative.com/event-details/escape-game-un-jeu-denquete-et-denigmes-3",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Rejoignez-nous pour une découverte énigmatique de notre Ressourcerie !",
+      "image": "https://cdn.paris.fr/qfapv4/2026/09/18/huge-95cf106f241862bf161ec9dee4be373a.jpg"
+    },
+    {
       "title": "La Voix de Noël, le spectacle immersif",
       "start": "2026-12-18T20:00:00+02:00",
       "end": "2026-12-18T21:00:00+02:00",
@@ -2336,6 +2317,23 @@
       "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
+      "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
+      "start": "2026-12-19T10:00:00+02:00",
+      "end": "2026-12-19T17:00:00+02:00",
+      "city": "Paris",
+      "lat": 48.8624620152928,
+      "lon": 2.40238102264814,
+      "category": "Loisir",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": null,
+      "url": "https://www.helloasso.com/associations/le-paysan-urbain-paris",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Le Paysan Urbain Paris organise des ateliers créatifs ou de bien-être les samedis !",
+      "image": "https://cdn.paris.fr/qfapv4/2026/05/11/huge-8015db1e8d0a5fa07066ea5515457ac0.jpg"
+    },
+    {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
       "start": "2026-12-19T10:00:00+02:00",
       "end": "2026-12-19T18:00:00+02:00",
@@ -2352,23 +2350,6 @@
       "description": "Envie de fêter votre anniversaire ou celui de votre enfant dans un musée ? C'est possible au musée des Plans-Reliefs ! Choisissez parmi une dizaine d'activités pour une visite et atelier ludique dans un musée insolite, situé au cœur de Paris, à l'Hôtel des Invalides.",
       "image": "https://cdn.paris.fr/qfapv4/2025/03/10/huge-7cc5d0d352728a30e57082505d154345.jpg",
       "aiSummary": "Le musée des Plans-Reliefs à Paris propose de fêter les anniversaires des enfants et des adultes grâce à un choix d'une dizaine d'activités. Cette formule permet de profiter d'une visite et d'un atelier ludique au cœur de l'Hôtel des Invalides, offrant ainsi une découverte originale de ce musée insolite."
-    },
-    {
-      "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
-      "start": "2026-12-19T10:00:00+02:00",
-      "end": "2026-12-19T17:00:00+02:00",
-      "city": "Paris",
-      "lat": 48.8624620152928,
-      "lon": 2.40238102264814,
-      "category": "Loisir",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": null,
-      "url": "https://www.helloasso.com/associations/le-paysan-urbain-paris",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Le Paysan Urbain Paris organise des ateliers créatifs ou de bien-être les samedis !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/05/11/huge-8015db1e8d0a5fa07066ea5515457ac0.jpg"
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -2407,24 +2388,6 @@
       "aiSummary": "Du 5 au 23 décembre, le quartier de Belleville se met à l'heure de Noël en mettant à l'honneur la créativité et les savoir-faire artisanaux. Les familles pourront ainsi profiter d'un parcours chaleureux et découvrir différentes réalisations locales. Cette sortie originale invite petits et grands à explorer l'artisanat sous un autre angle à l'approche des fêtes de fin d'année."
     },
     {
-      "title": "Marché et village de Noël suisse à la Villette",
-      "start": "2026-12-19T10:00:00+02:00",
-      "end": "2026-12-19T23:00:00+02:00",
-      "city": "Paris",
-      "lat": 48.8889520144504,
-      "lon": 2.39245399944133,
-      "category": "Loisir",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "La seconde édition du Village de Noël à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
-      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
-      "aiSummary": "Ce marché et village de Noël suisse s'installe à Paris pour sa seconde édition, proposant une ambiance festive et montagnarde. Les familles pourront découvrir les traditions helvétiques et profiter des animations proposées au cœur de La Villette durant toute la période des fêtes."
-    },
-    {
       "title": "Visite en famille « Il était une fois » à l'Arc de triomphe",
       "start": "2026-12-19T10:00:00+02:00",
       "end": "2026-12-19T11:30:00+02:00",
@@ -2441,6 +2404,24 @@
       "description": "Prenez part à une visite en famille participative et théâtralisée, ponctuée de contes, d'ombres chinoises et de dessins.",
       "image": "https://cdn.paris.fr/qfapv4/2025/12/03/huge-a16d47493968e8d40fa84c3248eef2b0.png",
       "aiSummary": "Lors de cette visite participative et théâtralisée de l'Arc de triomphe, les enfants découvrent les lieux à travers des contes, des spectacles d'ombres chinoises et des activités de dessin. Cette sortie originale et immersive permet aux familles de s'approprier le monument historique de manière ludique et artistique."
+    },
+    {
+      "title": "Marché et village de Noël suisse à la Villette",
+      "start": "2026-12-19T10:00:00+02:00",
+      "end": "2026-12-19T23:00:00+02:00",
+      "city": "Paris",
+      "lat": 48.8889520144504,
+      "lon": 2.39245399944133,
+      "category": "Loisir",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": 0,
+      "url": "https://www.paris.fr/evenements/marche-et-village-de-noel-suisse-a-la-villette-127881",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "La seconde édition du Village de Noël à Paris - La Villette se déroulera du 28 novembre au 27 décembre 2026.",
+      "image": "https://cdn.paris.fr/qfapv4/2025/12/18/huge-941e53b6b35f5bb476cdc874d4f56467.jpg",
+      "aiSummary": "Ce marché et village de Noël suisse s'installe à Paris pour sa seconde édition, proposant une ambiance festive et montagnarde. Les familles pourront découvrir les traditions helvétiques et profiter des animations proposées au cœur de La Villette durant toute la période des fêtes."
     },
     {
       "title": "Station Grand Nord",
@@ -2601,24 +2582,6 @@
       "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-cbfc3c43f0c34ae3579c5c4540e389e1.jpg"
     },
     {
-      "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
-      "start": "2026-12-19T10:30:00+02:00",
-      "end": "2026-12-19T18:30:00+02:00",
-      "city": "Paris",
-      "lat": 48.843889017051,
-      "lon": 2.32846504185744,
-      "category": "Spectacle",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": 0,
-      "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
-      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
-      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
-    },
-    {
       "title": "Atelier de conversation en français",
       "start": "2026-12-19T10:30:00+02:00",
       "end": "2026-12-19T12:00:00+02:00",
@@ -2635,6 +2598,24 @@
       "description": "Un rendez-vous hebdomadaire pour les personnes apprenant le français afin de le pratiquer en toute convivialité.",
       "image": "https://cdn.paris.fr/qfapv4/2026/03/25/huge-a7c2159cb0c1a3524270746211008f2c.jpg",
       "aiSummary": "Cet atelier hebdomadaire propose aux participants d'apprendre et de pratiquer le français dans une ambiance conviviale et chaleureuse. Ce rendez-vous régulier à Paris permet d'échanger facilement pour progresser rapidement à l'oral grâce à des discussions partagées en toute simplicité."
+    },
+    {
+      "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
+      "start": "2026-12-19T10:30:00+02:00",
+      "end": "2026-12-19T18:30:00+02:00",
+      "city": "Paris",
+      "lat": 48.843889017051,
+      "lon": 2.32846504185744,
+      "category": "Spectacle",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": 0,
+      "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. I",
+      "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
+      "aiSummary": "À Paris, cette exposition met en lumière l'œuvre du peintre et navigateur André Dauchez à travers ses représentations de la Bretagne et de la capitale. Les visiteurs découvriront le travail de cet artiste aux multiples facettes, à la fois graveur, illustrateur et photographe, révélant son attachement profond au Finistère et aux paysages aquatiques, du fleuve à l'océan."
     },
     {
       "title": "L'Atelier créatif ados-adultes",
@@ -8769,6 +8750,23 @@
       "aiSummary": "Pour les fêtes de fin d'année, Bercy Village se transforme en une véritable forêt enchantée au cœur de Paris. Les enfants pourront ainsi profiter de cette ambiance magique et féerique spécialement créée pour célébrer la période de Noël dans la capitale."
     },
     {
+      "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
+      "start": "2026-12-26T10:00:00+02:00",
+      "end": "2026-12-26T17:00:00+02:00",
+      "city": "Paris",
+      "lat": 48.8624620152928,
+      "lon": 2.40238102264814,
+      "category": "Loisir",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": null,
+      "url": "https://www.helloasso.com/associations/le-paysan-urbain-paris",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "Le Paysan Urbain Paris organise des ateliers créatifs ou de bien-être les samedis !",
+      "image": "https://cdn.paris.fr/qfapv4/2026/05/11/huge-8015db1e8d0a5fa07066ea5515457ac0.jpg"
+    },
+    {
       "title": "Fêter son anniversaire au musée des Plans-Reliefs (enfants et adultes !)",
       "start": "2026-12-26T10:00:00+02:00",
       "end": "2026-12-26T18:00:00+02:00",
@@ -8785,23 +8783,6 @@
       "description": "Envie de fêter votre anniversaire ou celui de votre enfant dans un musée ? C'est possible au musée des Plans-Reliefs ! Choisissez parmi une dizaine d'activités pour une visite et atelier ludique dans un musée insolite, situé au cœur de Paris, à l'Hôtel des Invalides.",
       "image": "https://cdn.paris.fr/qfapv4/2025/03/10/huge-7cc5d0d352728a30e57082505d154345.jpg",
       "aiSummary": "Le musée des Plans-Reliefs à Paris propose de fêter les anniversaires des enfants et des adultes grâce à un choix d'une dizaine d'activités. Cette formule permet de profiter d'une visite et d'un atelier ludique au cœur de l'Hôtel des Invalides, offrant ainsi une découverte originale de ce musée insolite."
-    },
-    {
-      "title": "Les ateliers créatifs du Paysan Urbain Paris : le programme de Octobre",
-      "start": "2026-12-26T10:00:00+02:00",
-      "end": "2026-12-26T17:00:00+02:00",
-      "city": "Paris",
-      "lat": 48.8624620152928,
-      "lon": 2.40238102264814,
-      "category": "Loisir",
-      "minAge": null,
-      "maxAge": null,
-      "familyVerified": true,
-      "price": null,
-      "url": "https://www.helloasso.com/associations/le-paysan-urbain-paris",
-      "source": "Que faire à Paris — Ville de Paris",
-      "description": "Le Paysan Urbain Paris organise des ateliers créatifs ou de bien-être les samedis !",
-      "image": "https://cdn.paris.fr/qfapv4/2026/05/11/huge-8015db1e8d0a5fa07066ea5515457ac0.jpg"
     },
     {
       "title": "Une patinoire de glace à La Défense",
@@ -14243,6 +14224,24 @@
       "description": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
       "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
       "aiSummary": "Au musée Carnavalet à Paris, découvrez l’exposition consacrée à Jacques Villeglé et à l’art urbain à l’occasion du centenaire de sa naissance. Les visiteurs pourront suivre les pas de l’artiste à travers une déambulation artistique originale. Cette sortie culturelle met en valeur le lien entre l’œuvre de Villeglé et la capitale."
+    },
+    {
+      "title": "Bienvenue à la Cité des bébés",
+      "start": "2027-01-05T14:30:00+02:00",
+      "end": "2027-01-05T17:30:00+02:00",
+      "city": "Paris",
+      "lat": 48.89568,
+      "lon": 2.387654,
+      "category": "Spectacle",
+      "minAge": null,
+      "maxAge": null,
+      "familyVerified": true,
+      "price": null,
+      "url": "https://billetterie.cite-sciences.fr/activites.html?tx_site_offerbooking%5Boffer%5D=396&cHash=468734c2d5b11d6a225a1dc7ddff4605",
+      "source": "Que faire à Paris — Ville de Paris",
+      "description": "La Cité des bébés accueille les tout-petits et leurs accompagnateurs dans un espace chaleureux et coloré, conçu sans plastique ni écran. Dans ce lieu unique en son genre, les bébés ouvrent grand les yeux sur leur environnement et l'explorent à leur guise.",
+      "image": "https://cdn.paris.fr/qfapv4/2026/09/25/huge-feec5e80e7c9e724c226fefdd44b4f62.jpg",
+      "aiSummary": "Les tout-petits et leurs accompagnateurs découvrent un espace chaleureux, coloré, sans plastique ni écran. Dans ce lieu unique, les enfants ouvrent grand les yeux et explorent leur environnement à leur guise, favorisant ainsi leur éveil en toute liberté."
     }
   ]
 }

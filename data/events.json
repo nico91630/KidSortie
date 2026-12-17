@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:04:06.514Z",
+  "updatedAt": "2026-12-17T13:24:50.098Z",
   "events": [
     {
       "title": "Le Palais des enfants",
@@ -758,6 +758,24 @@
       "aiSummary": "Le Palais des enfants à Paris propose aux familles un espace inédit mêlant culture artistique et scientifique. Les enfants de 2 à 10 ans y découvrent des expositions immersives, des manipulations et des œuvres d'art grâce à des dispositifs adaptés. Cette sortie originale éveille leur curiosité, stimule leur esprit scientifique et développe leur sensibilité artistique à travers des parcours interactifs."
     },
     {
+      "title": "Chanter avec son enfant de 3 à 6 ans",
+      "start": "2027-01-23T10:30:00+01:00",
+      "end": "2027-01-23T12:00:00+01:00",
+      "city": "Issy-les-Moulineaux",
+      "lat": 48.824476,
+      "lon": 2.274063,
+      "category": "Loisir",
+      "familyVerified": true,
+      "minAge": 3,
+      "maxAge": 99,
+      "price": null,
+      "description": "Un atelier ludique ouvert aux parents, père et mère, accompagnés de leur enfant âgé de 3 à 6 ans, animé par Marie-Anne Sévin, sur inscription. Dans le cadre de son cycle d'ateliers **L’accueil du bébé et du jeune enfant**, l'Espace Parent-Enfant vous accueille à l'Espace Andrée Chedid pour un atelier :\n\n### Chanter avec son enfant, animé par Marie-Anne Sévin, samedi 23 janvier 2027 de 10h30 à 12h\n\nOffrez-vous le bonheur de juste chanter... en famille avec votre enfant âgé de 3 à 6 ans !\n\nLors de ces ateliers ludiques, vous serez amenés à explorer les sons, les rythmes, les chants et à découvrir votre musicien intérieur avec votre enfant.\n\nPartager l’harmonie musicale le temps d’un atelier, c’est aussi rapporter un peu d’harmonie à la maison. Pendant 1h30, vous travaillerez sur le corps, la voix, le mouvement, vous jouerez et créerez des orchestres éphémères, partagerez les chants sans recherche de performance, simplement dans le plaisir de la musique ; ne dit-on pas : jouer de la musique ?\n\nCet atelier animé par [Marie-Anne Sévin](https://marieannesevinee.wordpress.com/), musicienne en animation relationnelle, s’adresse aux enfants de 3 à 6 ans accompagnés par au moins un parent.\n\nInscription par téléphone au 01 41 23 92 20 ou par mail [espaceparent-enfant@clavim.asso.fr](mailto:espaceparent-enfant@clavim.asso.fr)",
+      "image": null,
+      "source": "OpenAgenda · agenda 65333215",
+      "url": "https://openagenda.com/espaceparentenfant/events/17523232_chanter-avec-son-enfant-de-3-a-6-ans-8617038",
+      "aiSummary": "À Issy-les-Moulineaux, cet atelier ludique invite les parents et leurs enfants de 3 à 6 ans à explorer ensemble les sons, les rythmes et le mouvement. Animé par Marie-Anne Sévin, ce moment de partage musical permet de créer des orchestres éphémères et de chanter en famille pour le simple plaisir de la musique, sans esprit de performance."
+    },
+    {
       "title": "Le Palais des enfants",
       "start": "2027-01-24T09:30:00+01:00",
       "end": "2027-01-24T19:00:00+01:00",
@@ -1494,6 +1512,24 @@
       "source": "OpenAgenda · agenda 78042370",
       "url": "https://openagenda.com/palais-de-la-decouverte/events/64600223_le-palais-des-enfants",
       "aiSummary": "Le Palais des enfants à Paris propose aux familles un espace inédit mêlant culture artistique et scientifique. Les enfants de 2 à 10 ans y découvrent des expositions immersives, des manipulations et des œuvres d'art grâce à des dispositifs adaptés. Cette sortie originale éveille leur curiosité, stimule leur esprit scientifique et développe leur sensibilité artistique à travers des parcours interactifs."
+    },
+    {
+      "title": "Chanter avec son enfant de 3 à 6 ans",
+      "start": "2027-03-06T10:30:00+01:00",
+      "end": "2027-03-06T12:00:00+01:00",
+      "city": "Issy-les-Moulineaux",
+      "lat": 48.824476,
+      "lon": 2.274063,
+      "category": "Loisir",
+      "familyVerified": true,
+      "minAge": 3,
+      "maxAge": 99,
+      "price": null,
+      "description": "Un atelier ludique ouvert aux parents, père et mère, accompagnés de leur enfant âgé de 3 à 6 ans, animé par Marie-Anne Sévin, sur inscription. Dans le cadre de son cycle d'ateliers **L’accueil du bébé et du jeune enfant**, l'Espace Parent-Enfant vous accueille à l'Espace Andrée Chedid pour un atelier :\n\n### Chanter avec son enfant, animé par Marie-Anne Sévin, samedi 6 mars 2027 de 10h30 à 12h\n\nOffrez-vous le bonheur de juste chanter... en famille avec votre enfant âgé de 3 à 6 ans !\n\nLors de ces ateliers ludiques, vous serez amenés à explorer les sons, les rythmes, les chants et à découvrir votre musicien intérieur avec votre enfant.\n\nPartager l’harmonie musicale le temps d’un atelier, c’est aussi rapporter un peu d’harmonie à la maison. Pendant 1h30, vous travaillerez sur le corps, la voix, le mouvement, vous jouerez et créerez des orchestres éphémères, partagerez les chants sans recherche de performance, simplement dans le plaisir de la musique ; ne dit-on pas : jouer de la musique ?\n\nCet atelier animé par [Marie-Anne Sévin](https://marieannesevinee.wordpress.com/), musicienne en animation relationnelle, s’adresse aux enfants de 3 à 6 ans accompagnés par au moins un parent.\n\nInscription par téléphone au 01 41 23 92 20 ou par mail [espaceparent-enfant@clavim.asso.fr](mailto:espaceparent-enfant@clavim.asso.fr)",
+      "image": null,
+      "source": "OpenAgenda · agenda 65333215",
+      "url": "https://openagenda.com/espaceparentenfant/events/83023440_chanter-avec-son-enfant-de-3-a-6-ans-9636175",
+      "aiSummary": "À Issy-les-Moulineaux, cet atelier ludique invite les parents et leurs enfants à explorer ensemble les sons, les rythmes et les chants à travers le corps, la voix et le mouvement. Animé par Marie-Anne Sévin à l'Espace Andrée Chedid, ce moment partagé permet de créer des orchestres éphémères et de jouer de la musique en famille, simplement pour le plaisir et sans recherche de performance."
     },
     {
       "title": "Le Palais des enfants",
