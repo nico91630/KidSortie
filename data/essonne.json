@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:13:16.397Z",
+  "updatedAt": "2026-12-17T06:04:35.574Z",
   "source": "Essonne Tourisme",
   "events": [
     {
@@ -69,6 +69,23 @@
       "image": null,
       "source": "Essonne Tourisme (Apidae)",
       "url": "https://www.essonnetourisme.com/p/jeu-de-piste/"
+    },
+    {
+      "title": "Atelier créatif avec Marie Lavault",
+      "start": "2027-03-13T11:00:00.000Z",
+      "end": "2027-03-13T11:00:00.000Z",
+      "city": "Palaiseau",
+      "lat": 48.717488,
+      "lon": 2.250778,
+      "category": "Loisir",
+      "familyVerified": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": " ",
+      "image": null,
+      "source": "Essonne Tourisme (Apidae)",
+      "url": "https://www.essonnetourisme.com/p/atelier-creatif-avec-marie-lavault/"
     }
   ]
 }
