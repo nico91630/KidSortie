@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:00:14.461Z",
+  "updatedAt": "2026-12-18T22:10:25.411Z",
   "source": "Essonne Tourisme",
   "events": [
     {
@@ -237,24 +237,6 @@
       "url": "https://www.essonnetourisme.com/p/portes-ouvertes-de-noel-a-la-corbeille-a-confitures/"
     },
     {
-      "title": "Concert gratuit – Chants de Noël sacrés, anciens, traditionnels",
-      "start": "2026-12-20T11:00:00.000Z",
-      "end": "2026-12-20T11:00:00.000Z",
-      "city": "Guillerval",
-      "lat": 48.364066,
-      "lon": 2.099382,
-      "category": "Spectacle",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Concert gratuit - Chants de Noël sacrés, anciens, traditionnels - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de touri",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/concert-gratuit-chants-de-noel-sacres-anciens-traditionnels/"
-    },
-    {
       "title": "Marche de Noël du Doyenne",
       "start": "2026-12-20T11:00:00.000Z",
       "end": "2026-12-20T11:00:00.000Z",
@@ -271,6 +253,24 @@
       "image": null,
       "source": "Essonne Tourisme · Noël",
       "url": "https://www.essonnetourisme.com/p/marche-de-noel-du-doyenne/"
+    },
+    {
+      "title": "Concert gratuit – Chants de Noël sacrés, anciens, traditionnels",
+      "start": "2026-12-20T11:00:00.000Z",
+      "end": "2026-12-20T11:00:00.000Z",
+      "city": "Guillerval",
+      "lat": 48.364066,
+      "lon": 2.099382,
+      "category": "Spectacle",
+      "familyVerified": true,
+      "christmas": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Concert gratuit - Chants de Noël sacrés, anciens, traditionnels - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de touri",
+      "image": null,
+      "source": "Essonne Tourisme · Noël",
+      "url": "https://www.essonnetourisme.com/p/concert-gratuit-chants-de-noel-sacres-anciens-traditionnels/"
     },
     {
       "title": "Les Vacances de Noël à la Ferme",
