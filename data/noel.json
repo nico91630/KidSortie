@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:28:48.287Z",
+  "updatedAt": "2026-12-19T21:29:00.036Z",
   "source": "Essonne Tourisme",
   "events": [
     {
@@ -183,24 +183,6 @@
       "url": "https://www.essonnetourisme.com/p/marche-de-noel-du-doyenne/"
     },
     {
-      "title": "Portes ouvertes de Noël à La Corbeille à Confitures",
-      "start": "2026-12-20T11:00:00.000Z",
-      "end": "2026-12-20T11:00:00.000Z",
-      "city": "Évry-Courcouronnes",
-      "lat": 48.641061,
-      "lon": 2.438004,
-      "category": "Événement",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Portes ouvertes de Noël à La Corbeille à Confitures - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérati",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/portes-ouvertes-de-noel-a-la-corbeille-a-confitures/"
-    },
-    {
       "title": "Concert gratuit – Chants de Noël sacrés, anciens, traditionnels",
       "start": "2026-12-20T11:00:00.000Z",
       "end": "2026-12-20T11:00:00.000Z",
@@ -217,6 +199,24 @@
       "image": null,
       "source": "Essonne Tourisme · Noël",
       "url": "https://www.essonnetourisme.com/p/concert-gratuit-chants-de-noel-sacres-anciens-traditionnels/"
+    },
+    {
+      "title": "Portes ouvertes de Noël à La Corbeille à Confitures",
+      "start": "2026-12-20T11:00:00.000Z",
+      "end": "2026-12-20T11:00:00.000Z",
+      "city": "Évry-Courcouronnes",
+      "lat": 48.641061,
+      "lon": 2.438004,
+      "category": "Événement",
+      "familyVerified": true,
+      "christmas": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Portes ouvertes de Noël à La Corbeille à Confitures - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérati",
+      "image": null,
+      "source": "Essonne Tourisme · Noël",
+      "url": "https://www.essonnetourisme.com/p/portes-ouvertes-de-noel-a-la-corbeille-a-confitures/"
     },
     {
       "title": "Les Vacances de Noël à la Ferme",
