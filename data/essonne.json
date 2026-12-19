@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-12-18T22:10:03.898Z",
+  "updatedAt": "2026-12-19T05:26:58.402Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Fête des Enfants",
-      "start": "2026-12-18T11:00:00.000Z",
-      "end": "2026-12-18T11:00:00.000Z",
-      "city": "Milly-la-Forêt",
-      "lat": 48.40382,
-      "lon": 2.46938,
-      "category": "Découverte",
-      "familyVerified": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": 0,
-      "description": " ",
-      "image": null,
-      "source": "Essonne Tourisme (Apidae)",
-      "url": "https://www.essonnetourisme.com/p/fete-des-enfants/"
-    },
     {
       "title": "Agenda des p’tits curieux – Atelier Jeux dansés et chantés",
       "start": "2026-12-19T11:00:00.000Z",
