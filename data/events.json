@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:16:34.204Z",
+  "updatedAt": "2026-12-20T12:34:26.451Z",
   "events": [
     {
       "title": "Le Palais des enfants",
@@ -1692,6 +1692,24 @@
       "source": "OpenAgenda · agenda 78042370",
       "url": "https://openagenda.com/palais-de-la-decouverte/events/64600223_le-palais-des-enfants",
       "aiSummary": "Le Palais des enfants à Paris propose aux familles un espace inédit mêlant culture artistique et scientifique. Les enfants de 2 à 10 ans y découvrent des expositions immersives, des manipulations et des œuvres d'art grâce à des dispositifs adaptés. Cette sortie originale éveille leur curiosité, stimule leur esprit scientifique et développe leur sensibilité artistique à travers des parcours interactifs."
+    },
+    {
+      "title": "Mini JAM",
+      "start": "2027-03-23T20:00:00+01:00",
+      "end": "2027-03-23T22:00:00+01:00",
+      "city": "Meudon",
+      "lat": 48.787524,
+      "lon": 2.228106,
+      "category": "Spectacle",
+      "familyVerified": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Que vous soyez musicien amateur, chanteur ou simple mélomane venez partager un moment chaleureux autour des grands classiques de la pop et du rock. Des instruments de musiques électroniques et... Que vous soyez musicien amateur, chanteur ou simple mélomane venez partager un moment chaleureux autour des grands classiques de la pop et du rock.\n\nDes instruments de musiques électroniques et acoustiques pourront vous être prêtés pour cette occasion !",
+      "image": null,
+      "source": "OpenAgenda · agenda 50008175",
+      "url": "https://openagenda.com/mediatheques-de-meudon/events/91019374_mini-jam",
+      "aiSummary": "À Meudon, l'événement Mini JAM invite les familles à partager un moment musical chaleureux autour de grands classiques de la pop et du rock. Petits et grands pourront chanter, jouer ou découvrir des instruments électroniques et acoustiques mis à leur disposition pour l'occasion."
     },
     {
       "title": "Le Palais des enfants",
