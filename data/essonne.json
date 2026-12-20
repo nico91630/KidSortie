@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-12-19T21:28:41.307Z",
+  "updatedAt": "2026-12-20T05:17:05.103Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Agenda des p’tits curieux – Atelier Jeux dansés et chantés",
-      "start": "2026-12-19T11:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
-      "city": "Saint-Michel-sur-Orge",
-      "lat": 48.63671,
-      "lon": 2.320303,
-      "category": "Loisir",
-      "familyVerified": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": 0,
-      "description": " ",
-      "image": null,
-      "source": "Essonne Tourisme (Apidae)",
-      "url": "https://www.essonnetourisme.com/p/agenda-des-ptits-curieux-atelier-jeux-danses-et-chantes/"
-    },
     {
       "title": "Atelier créatif – Le Merveilleux noël de Tom le chat",
       "start": "2026-12-22T11:00:00.000Z",
