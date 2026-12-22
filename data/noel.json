@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-22T00:47:51.883Z",
+  "updatedAt": "2026-12-22T14:19:47.583Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Les Vacances de Noël à la Ferme",
-      "start": "2026-12-21T11:00:00.000Z",
-      "end": "2026-12-21T11:00:00.000Z",
-      "city": "Saintry-sur-Seine",
-      "lat": 48.591861,
-      "lon": 2.48871,
-      "category": "Loisir",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Les Vacances de Noël à la Ferme - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérations & comités Patrim",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/les-vacances-de-noel-a-la-ferme/"
-    },
     {
       "title": "Atelier créatif – Le Merveilleux noël de Tom le chat",
       "start": "2026-12-22T11:00:00.000Z",
