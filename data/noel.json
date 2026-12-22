@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-22T14:19:47.583Z",
+  "updatedAt": "2026-12-22T23:17:47.321Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Atelier créatif – Le Merveilleux noël de Tom le chat",
-      "start": "2026-12-22T11:00:00.000Z",
-      "end": "2026-12-22T11:00:00.000Z",
-      "city": "Chilly-Mazarin",
-      "lat": 48.703098,
-      "lon": 2.315471,
-      "category": "Loisir",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Atelier créatif - Le Merveilleux noël de Tom le chat - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérat",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/atelier-creatif-le-merveilleux-noel-de-tom-le-chat/"
-    },
     {
       "title": "Le grand Noël des animaux",
       "start": "2026-12-23T11:00:00.000Z",
@@ -75,24 +57,6 @@
       "url": "https://www.essonnetourisme.com/p/les-vacances-de-noel-a-la-ferme/"
     },
     {
-      "title": "Le Village de Noël",
-      "start": "2026-12-24T11:00:00.000Z",
-      "end": "2026-12-24T11:00:00.000Z",
-      "city": "Étampes",
-      "lat": 48.434387,
-      "lon": 2.161847,
-      "category": "Événement",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Le Village de Noël - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérations & comités Patrimoine Musées &",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/le-village-de-noel/"
-    },
-    {
       "title": "Orsay en Fêtes",
       "start": "2026-12-24T11:00:00.000Z",
       "end": "2026-12-24T11:00:00.000Z",
@@ -109,6 +73,24 @@
       "image": null,
       "source": "Essonne Tourisme · Noël",
       "url": "https://www.essonnetourisme.com/p/orsay-en-fetes/"
+    },
+    {
+      "title": "Le Village de Noël",
+      "start": "2026-12-24T11:00:00.000Z",
+      "end": "2026-12-24T11:00:00.000Z",
+      "city": "Étampes",
+      "lat": 48.434387,
+      "lon": 2.161847,
+      "category": "Événement",
+      "familyVerified": true,
+      "christmas": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Le Village de Noël - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérations & comités Patrimoine Musées &",
+      "image": null,
+      "source": "Essonne Tourisme · Noël",
+      "url": "https://www.essonnetourisme.com/p/le-village-de-noel/"
     },
     {
       "title": "Stage de dessin et peinture — Noël 2026 à Gif-sur-Yvette",
