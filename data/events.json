@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:13:32.472Z",
+  "updatedAt": "2026-12-23T14:01:13.253Z",
   "events": [
     {
       "title": "Le Palais des enfants",
@@ -74,7 +74,7 @@
       "aiSummary": "Le Palais des enfants à Paris propose aux familles un espace inédit mêlant culture artistique et scientifique. Les enfants de 2 à 10 ans y découvrent des expositions immersives, des manipulations et des œuvres d'art grâce à des dispositifs adaptés. Cette sortie originale éveille leur curiosité, stimule leur esprit scientifique et développe leur sensibilité artistique à travers des parcours interactifs."
     },
     {
-      "title": "Spectacle de magie",
+      "title": "Spectacle de magie à la Médiathèque des Chartreux",
       "start": "2026-12-27T15:00:00+01:00",
       "end": "2026-12-27T16:00:00+01:00",
       "city": "Issy-les-Moulineaux",
@@ -85,11 +85,11 @@
       "minAge": null,
       "maxAge": null,
       "price": null,
-      "description": "Une animation hors-les-murs du Musée Français de la Carte à Jouer dans les Médiathèques. Tout public à partir de 6 ans.  \nPour le confort de tous, aucune entrée ne sera possible après le début de l'animation. Merci de votre compréhension.",
+      "description": "Une animation hors-les-murs du Musée Français de la Carte à Jouer à la Médiathèque des Chartreux. Tout public à partir de 6 ans.  \nPour le confort de tous, aucune entrée ne sera possible après le début de l'animation. Merci de votre compréhension.",
       "image": null,
       "source": "OpenAgenda · agenda 16624806",
       "url": "https://openagenda.com/mediatheques-issy/events/9943209_spectacle-de-magie-5302415",
-      "aiSummary": "Les enfants découvrent un spectacle de magie proposé par le Musée Français de la Carte à Jouer dans le cadre d'une animation hors-les-murs organisée en médiathèque. Cette sortie culturelle originale permet aux familles de profiter d'une représentation accessible dès six ans au plus près de chez elles."
+      "aiSummary": "La Médiathèque des Chartreux à Issy-les-Moulineaux accueille une animation magique proposée hors-les-murs par le Musée Français de la Carte à Jouer. Accessible à partir de 6 ans, ce spectacle invite le jeune public à découvrir des tours fascin ants. Une sortie culturelle originale et surprenante, idéale pour partager un moment ludique en famille."
     },
     {
       "title": "Le Palais des enfants",
