@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-24T06:21:31.691Z",
+  "updatedAt": "2026-12-24T18:56:04.168Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Le Village de Noël",
-      "start": "2026-12-24T11:00:00.000Z",
-      "end": "2026-12-24T11:00:00.000Z",
-      "city": "Étampes",
-      "lat": 48.434387,
-      "lon": 2.161847,
-      "category": "Événement",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Le Village de Noël - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérations & comités Patrimoine Musées &",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/le-village-de-noel/"
-    },
     {
       "title": "Les Vacances de Noël à la Ferme",
       "start": "2026-12-24T11:00:00.000Z",
@@ -37,6 +19,24 @@
       "image": null,
       "source": "Essonne Tourisme · Noël",
       "url": "https://www.essonnetourisme.com/p/les-vacances-de-noel-a-la-ferme/"
+    },
+    {
+      "title": "Le Village de Noël",
+      "start": "2026-12-24T11:00:00.000Z",
+      "end": "2026-12-24T11:00:00.000Z",
+      "city": "Étampes",
+      "lat": 48.434387,
+      "lon": 2.161847,
+      "category": "Événement",
+      "familyVerified": true,
+      "christmas": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Le Village de Noël - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérations & comités Patrimoine Musées &",
+      "image": null,
+      "source": "Essonne Tourisme · Noël",
+      "url": "https://www.essonnetourisme.com/p/le-village-de-noel/"
     },
     {
       "title": "Orsay en Fêtes",
