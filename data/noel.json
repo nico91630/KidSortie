@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-29T07:22:44.625Z",
+  "updatedAt": "2026-12-29T20:08:53.012Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Stage de dessin et peinture — Noël 2026 à Gif-sur-Yvette",
-      "start": "2026-12-28T11:00:00.000Z",
-      "end": "2026-12-28T11:00:00.000Z",
-      "city": "Gif-sur-Yvette",
-      "lat": 48.701781,
-      "lon": 2.1354,
-      "category": "Événement",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Stage de dessin et peinture — Noël 2026 à Gif-sur-Yvette - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Féd",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/stage-de-dessin-et-peinture-noel-2026-a-gif-sur-yvette/"
-    },
     {
       "title": "Patinoire d’Arpajon – Noël",
       "start": "2026-12-31T11:00:00.000Z",
