@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:07:56.729Z",
+  "updatedAt": "2026-12-30T06:46:21.642Z",
   "events": [
     {
       "title": "Mini Croc'musique",
@@ -126,6 +126,24 @@
       "source": "OpenAgenda · agenda 50008175",
       "url": "https://openagenda.com/mediatheques-de-meudon/events/88916602_mini-crocmusique-604160",
       "aiSummary": "À la bibliothèque de Meudon, les tout-petits profitent d'un moment d'éveil partagé en compagnie des bibliothécaires. Ils découvrent des comptines, des jeux de doigts et des histoires rythmées par de la musique. Cette sortie sensorielle et chaleureuse favorise l'écoute et le plaisir des mots dès le plus jeune âge."
+    },
+    {
+      "title": "Soirée jeux vidéo – Play Together",
+      "start": "2027-03-05T20:00:00+01:00",
+      "end": "2027-03-05T22:00:00+01:00",
+      "city": "Meudon",
+      "lat": 48.787524,
+      "lon": 2.228106,
+      "category": "Loisir",
+      "familyVerified": true,
+      "minAge": null,
+      "maxAge": null,
+      "price": null,
+      "description": "Envie de passer une soirée pleine de fun et de complicité en famille ? Rejoignez-nous pour vivre l’aventure Play Together ! Parents, enfants, débutants ou gamers confirmés : tout le monde est le... Envie de passer une soirée pleine de fun et de complicité en famille ? Rejoignez-nous pour vivre l’aventure Play Together !  \nParents, enfants, débutants ou gamers confirmés : tout le monde est le bienvenu pour s’affronter, coopérer ou simplement découvrir en douceur des jeux autour de l’univers de la musique.\n\nUn moment idéal pour partager une passion commune, découvrir l’univers du jeu vidéo et surtout, s’amuser ensemble !  \n  \n![](/Default/basicimagedownload.ashx?itemGuid=509CBF4F-7838-4700-BE65-94024AD0EB05)",
+      "image": null,
+      "source": "OpenAgenda · agenda 50008175",
+      "url": "https://openagenda.com/mediatheques-de-meudon/events/21964733_soiree-jeux-video-play-together",
+      "aiSummary": "À Meudon, participez à une soirée jeux vidéo en famille autour de l'univers de la musique. Petits et grands, débutants ou joueurs confirmés, pourront s'affronter, coopérer et s'amuser ensemble. Ce rendez-vous convivial offre une belle occasion de partager un moment de complicité intergénérationnelle et de découvrir de nouveaux jeux."
     },
     {
       "title": "Chanter avec son enfant de 3 à 6 ans",
