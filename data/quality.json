@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:45:30.603Z",
+  "updatedAt": "2026-12-31T19:59:39.410Z",
   "sources": [
     {
       "name": "events",
@@ -7,15 +7,15 @@
       "valid": 14,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-31T06:44:29.152Z"
+      "updatedAt": "2026-12-31T19:58:34.906Z"
     },
     {
       "name": "paris",
       "read": 800,
-      "valid": 466,
+      "valid": 473,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-31T06:44:37.805Z"
+      "updatedAt": "2026-12-31T19:58:44.859Z"
     },
     {
       "name": "essonne",
@@ -23,7 +23,7 @@
       "valid": 2,
       "near10": 0,
       "near20": 1,
-      "updatedAt": "2026-12-31T06:45:00.002Z"
+      "updatedAt": "2026-12-31T19:59:06.935Z"
     },
     {
       "name": "familinparis",
@@ -31,23 +31,23 @@
       "valid": 0,
       "near10": 0,
       "near20": 0,
-      "updatedAt": "2026-12-31T06:45:09.519Z"
+      "updatedAt": "2026-12-31T19:59:14.759Z"
     },
     {
       "name": "noel",
       "read": 3,
-      "valid": 1,
-      "near10": 1,
-      "near20": 1,
-      "updatedAt": "2026-12-31T06:45:24.003Z"
+      "valid": 0,
+      "near10": 0,
+      "near20": 0,
+      "updatedAt": "2026-12-31T19:59:30.248Z"
     },
     {
       "name": "local",
-      "read": 1,
-      "valid": 1,
-      "near10": 1,
-      "near20": 1,
-      "updatedAt": "2026-12-31T06:45:11.481Z"
+      "read": 0,
+      "valid": 0,
+      "near10": 0,
+      "near20": 0,
+      "updatedAt": "2026-12-31T19:59:17.222Z"
     },
     {
       "name": "evasion",
@@ -63,15 +63,15 @@
       "valid": 1,
       "near10": 1,
       "near20": 1,
-      "updatedAt": "2026-12-31T06:45:30.494Z"
+      "updatedAt": "2026-12-31T19:59:39.284Z"
     }
   ],
   "summary": {
-    "validEvents": 473,
-    "near10": 3,
-    "near20": 4,
-    "between20And40": 469,
-    "near20Christmas": 2,
+    "validEvents": 477,
+    "near10": 1,
+    "near20": 2,
+    "between20And40": 475,
+    "near20Christmas": 0,
     "near20Shows": 1
   }
 }

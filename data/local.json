@@ -1,26 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:45:11.481Z",
+  "updatedAt": "2026-12-31T19:59:17.222Z",
   "source": "Agendas locaux et événements vérifiés",
-  "events": [
-    {
-      "title": "Patinoire de Noël d'Arpajon",
-      "city": "Arpajon",
-      "start": "2026-12-16T11:00:00+01:00",
-      "end": "2026-12-31T20:00:00+01:00",
-      "dateOnly": true,
-      "description": "Patinoire synthétique place du Marché du 16 au 31 décembre. Tarif annoncé : 3 € pour 20 minutes, patins inclus. Vérifier les horaires.",
-      "url": "https://www.arpajon91.fr/278-1557/fiche/marche-de-noel-et-patinoire.htm",
-      "source": "Ville d'Arpajon",
-      "price": 3,
-      "lat": 48.5902,
-      "lon": 2.2476,
-      "locationApprox": true,
-      "category": "Loisir",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "image": null
-    }
-  ]
+  "events": []
 }
