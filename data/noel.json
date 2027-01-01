@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-31T19:59:30.248Z",
+  "updatedAt": "2027-01-01T07:12:10.379Z",
   "source": "Essonne Tourisme",
   "events": [
-    {
-      "title": "Patinoire d’Arpajon – Noël",
-      "start": "2026-12-31T11:00:00.000Z",
-      "end": "2026-12-31T11:00:00.000Z",
-      "city": "Arpajon",
-      "lat": 48.588585,
-      "lon": 2.249824,
-      "category": "Événement",
-      "familyVerified": true,
-      "christmas": true,
-      "minAge": null,
-      "maxAge": null,
-      "price": null,
-      "description": "Patinoire d'Arpajon - Noël - Essonne Tourisme FR EN Mail Facebook Linkedin Instagram Fan d’Essonne Carte interactive Brochures Presse Espace Pro Tourisme d’Affaires La boutique Sortir L’Essonne Carte touristique interactive Présentation du territoire L’Essonne et son histoire Offices de tourisme Fédérations & comités Patrimoine ",
-      "image": null,
-      "source": "Essonne Tourisme · Noël",
-      "url": "https://www.essonnetourisme.com/p/patinoire-darpajon-noel/"
-    },
     {
       "title": "Festivités de Noël 2026 à Milly-la-Forêt",
       "start": "2027-01-03T11:00:00.000Z",
